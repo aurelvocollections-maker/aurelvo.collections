@@ -88,9 +88,40 @@ header h1{font-size:26px}.slide img{height:280px}.hero{padding:60px 15px 65px}.h
 }
 .offer-badge{position:absolute;top:12px;right:12px;background:#ff3b30;color:#fff;font-size:13px;font-weight:800;padding:6px 10px;border-radius:20px;z-index:2}
 .top-offer-bar{background:#ff3b30;color:#fff;text-align:center;padding:12px 10px;font-weight:800;font-size:16px;position:sticky;top:0;z-index:200;display:none}
+/* OPENING PAGE */
+#openingPage{position:fixed;inset:0;background:linear-gradient(160deg,#000 0%,#1a1200 60%,#3a2a00 100%);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:#fff;transition:all .6s ease}
+#openingPage.hide{opacity:0;visibility:hidden;transform:scale(1.05)}
+.open-logo{font-size:52px;font-weight:900;letter-spacing:6px;color:#d4af37;line-height:1}
+.open-logo span{display:block;font-size:13px;letter-spacing:10px;color:#fff;margin-top:8px;font-weight:400}
+.open-line{width:70px;height:3px;background:#d4af37;margin:22px auto;border-radius:10px}
+.open-tag{font-size:18px;color:#e8d9a0;line-height:1.6;max-width:420px}
+.open-btn{background:#d4af37;color:#000;border:none;padding:16px 42px;border-radius:30px;font-weight:900;font-size:18px;cursor:pointer;margin-top:28px;box-shadow:0 10px 30px rgba(212,175,55,.4)}
+.open-btn:hover{transform:scale(1.05)}
+.open-small{margin-top:18px;font-size:14px;color:#aaa;line-height:1.6}
+.open-cats{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.open-cats span{background:rgba(255,255,255,.1);border:1px solid rgba(212,175,55,.4);padding:8px 16px;border-radius:20px;font-size:13px;color:#fff}
+.open-whatsapp{margin-top:22px;background:#25D366;color:#fff;text-decoration:none;padding:12px 24px;border-radius:25px;font-weight:700;font-size:15px;display:inline-block}
+@media(max-width:700px){.open-logo{font-size:38px;letter-spacing:4px}}
 </style>
 </head>
 <body data-theme="emerald">
+<!-- OPENING PAGE -->
+<div id="openingPage">
+  <div style="font-size:40px">👑</div>
+  <div class="open-logo">AURELVO<span>COLLECTION</span></div>
+  <div class="open-line"></div>
+  <p class="open-tag">Premium Quality Watches, Suits,<br>Jewelry, Shoes & Perfume<br>Ab Pakistan ke har ghar me!</p>
+  <div class="open-cats">
+    <span>⌚ Watches</span>
+    <span>👔 Suits</span>
+    <span>💍 Jewelry</span>
+    <span>👟 Shoes</span>
+    <span>🌸 Perfume</span>
+  </div>
+  <button class="open-btn" onclick="closeOpening()">🛍️ SHOP NOW →</button>
+  <a class="open-whatsapp" href="https://wa.me/923098890935?text=Hello! I want to order from Aurelvo Collection.">💬 Chat on WhatsApp</a>
+  <p class="open-small">📍 Kanganpur • Cash on Delivery Available • All Pakistan Delivery<br>⭐ 4.9 Rated • 1000+ Happy Customers</p>
+</div>
 <div class="top-offer-bar" id="offerBar"></div>
 <header>
 <div class="top-row">
@@ -235,7 +266,6 @@ function setCat(cat,btn){currentCat=cat;currentMode='all';document.getElementByI
 function getCategories(){let map={};allProducts.forEach(p=>{let raw=(p.cat||'').trim();if(!raw)return;let key=raw.toLowerCase();if(!map[key])map[key]={name:raw,count:0};map[key].count++;});return Object.values(map).sort((a,b)=>b.count-a.count);}
 function updateOfferBar(){let bar=document.getElementById('offerBar');if(!bar) return;let offer='';for(let p of allProducts){let v=p.offerbar||p.offer||p["offer bar"]||p.banner||"";if(v&&v.trim()){offer=v.trim();break;}}globalOfferText=offer;globalOfferPercent=0;if(offer){let m=offer.match(/(\d+)\s*%/);if(m) globalOfferPercent=parseInt(m[1])||0;if(globalOfferPercent>90) globalOfferPercent=0;bar.innerText=offer;bar.style.display='block';}else{bar.style.display='none';}}
 function updateCatCounts(){let cats=getCategories();let heroEl=document.getElementById('heroCats');if(heroEl&&cats.length)heroEl.innerText=cats.map(c=>c.name).join(' • ');let bar=document.getElementById('catBar');if(bar){let html=`<button class="cat-btn ${currentCat==='all'?'active':''}" data-cat="all" onclick="setCat('all',this)">All (${allProducts.length})</button>`;cats.forEach(c=>{let key=c.name.toLowerCase();html+=`<button class="cat-btn ${currentCat===key?'active':''}" data-cat="${key}" onclick="setCat('${key}',this)">${c.name} (${c.count})</button>`;});bar.innerHTML=html;}let big=document.getElementById('catBig');if(big){if(!cats.length){big.innerHTML='<p style="padding:15px;color:#888">No category yet. Add product from Sheet!</p>';}else{big.innerHTML=cats.map(c=>{let safe=c.name.replace(/'/g,"");return `<div onclick="openCat('${safe}')">${c.name}<span>${c.count} Products</span></div>`;}).join('');}}}
-
 function getReviews(productName){ try{ return JSON.parse(localStorage.getItem("reviews_"+productName) || "[]"); }catch(e){ return []; } }
 function getAvgStars(productName){ let r=getReviews(productName); if(!r.length) return ""; let avg=r.reduce((a,b)=>a+b.stars,0)/r.length; return "★ ".repeat(Math.round(avg)) + " " + avg.toFixed(1) + " ("+r.length+" Reviews)"; }
 function renderReviews(productName){
@@ -257,7 +287,6 @@ function submitReview(){
   renderReviews(currentReviewProduct);
   alert("Thank you! Your review has been added.");
 }
-
 function openProduct(name){
   let p = allProducts.find(x => x.name.toLowerCase() == name.toLowerCase());
   if(!p){ alert("Product not found!"); return; }
@@ -306,6 +335,8 @@ function orderNow(n,pr,sizeVal,colorVal){
 function changeQty(val){currentQty=currentQty+val;if(currentQty<1)currentQty=1;if(currentQty>20)currentQty=20;document.getElementById("qtyDisplay").innerText=currentQty;let pTotal=currentProduct.price*currentQty;document.getElementById("totalDisplay").innerHTML="Product: Rs "+pTotal+" ("+currentQty+" x Rs "+currentProduct.price+")<br>Delivery: Rs "+DELIVERY_CHARGE+"<br><b>Total: Rs "+(pTotal+DELIVERY_CHARGE)+"</b>";}
 function closeModal(){document.getElementById("orderModal").style.display="none";}
 function confirmOrder(){let name=document.getElementById("cName").value.trim();let phone=document.getElementById("cPhone").value.trim();let city=document.getElementById("cCity").value.trim();let address=document.getElementById("cAddress").value.trim();let payment=document.getElementById("cPayment").value;let size=document.getElementById("cSize").value.trim();let color=document.getElementById("cColor").value.trim();if(!name||!phone||!city||!address){alert("Please fill all fields - Name, Phone, City, Address are required!");return;}let btn=document.getElementById("confirmBtn");btn.innerText="Sending Order...";btn.disabled=true;let finalTotal=(currentProduct.price*currentQty)+DELIVERY_CHARGE;fetch(ORDER_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({name:name,phone:phone,address:address,city:city,product:currentProduct.name,price:currentProduct.price,qty:currentQty,payment:payment,size:size,color:color,delivery:DELIVERY_CHARGE,total:finalTotal})}).then(()=>{document.getElementById("formBox").style.display="none";document.getElementById("successBox").style.display="block";document.getElementById("successQtyText").innerText="You ordered "+currentQty+" x "+currentProduct.name+(size?" ("+size+")":"")+(color?" - "+color:"")+". Product: Rs "+(currentProduct.price*currentQty)+" + Delivery Rs "+DELIVERY_CHARGE+" = Total: Rs "+finalTotal+". We will contact you soon!";document.getElementById("showOrderId").innerText="ORD-"+Date.now();document.getElementById("cName").value="";document.getElementById("cPhone").value="";document.getElementById("cCity").value="";document.getElementById("cAddress").value="";document.getElementById("cSize").value="";document.getElementById("cColor").value="";btn.innerText="Confirm Order ✅";btn.disabled=false;}).catch(()=>{alert("Order has been sent! Check your Sheet.");closeModal();});}
+function closeOpening(){ document.getElementById("openingPage").classList.add("hide"); setTimeout(()=>{ document.getElementById("openingPage").style.display="none"; },600); }
+setTimeout(()=>{ let op=document.getElementById("openingPage"); if(op && op.style.display!=="none"){ closeOpening(); } }, 6000);
 loadSheet();
 </script>
 </body>
