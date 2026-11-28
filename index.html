@@ -1,342 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" href="favicon.png?v=2">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aurelvo Collection - Premium Collection in Pakistan</title>
-<meta name="description" content="Aurelvo Collection - Best Quality Watches, Suits, Jewelry, Shoes & Perfume Online in Pakistan. Fast Delivery All Pakistan.">
+<title>AURELVO - Premium Branded Store</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
-body{background:#fdf8f2;color:#222}
-header{background:#111;color:#fff;padding:18px 20px 0;display:flex;flex-direction:column;gap:12px;position:sticky;top:0;z-index:100}
-.top-row{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-header h1{font-size:32px;color:#d4af37;line-height:1}
-header h1 span{font-size:14px;color:#ccc;display:block;margin-top:4px}
-.btn{background:#d4af37;color:#000;padding:14px 24px;border-radius:25px;font-weight:800;font-size:16px;cursor:pointer;border:none;white-space:nowrap}
-.hero{background:linear-gradient(135deg,#111,#3a2a00);color:#fff;text-align:center;padding:90px 15px 95px}
-.hero h2{font-size:52px}
-.hero p{color:#e8d9a0;margin-top:14px;font-size:21px}
-.section{max-width:1200px;margin:auto;padding:28px 18px 8px}
-.section h2{font-size:28px;margin-bottom:14px;border-left:6px solid #d4af37;padding-left:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px;padding:0 18px 12px;max-width:1200px;margin:auto}
-.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.08);position:relative}
-.card img{width:100%;height:230px;object-fit:cover;cursor:pointer}
-.card-body{padding:16px}
-.card-body h3{font-size:19px;cursor:pointer}
-.card-body h3:hover{color:#b8860b}
-.price{color:#b8860b;font-weight:800;font-size:18px}
-.old{color:#999;text-decoration:line-through;font-size:14px;margin-left:5px}
-.order{width:100%;background:#111;color:#D4AF37;border:none;padding:9px;border-radius:8px;font-weight:700;font-size:14px;cursor:pointer;margin-top:10px}
-.view-btn{width:100%;background:#fff;color:#111;border:1px solid #ddd;padding:11px;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;margin-top:8px}
-.view-btn:hover{background:#fdf8f2;border-color:#d4af37}
-.info-box{background:#fff;border-radius:18px;padding:24px;box-shadow:0 4px 15px rgba(0,0,0,.06);line-height:1.9;margin:0 18px 18px;font-size:16px}
-.info-box h3{color:#b8860b;margin-bottom:8px;font-size:20px}
-.pay-box{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:15px;padding:0 18px 12px;max-width:1200px;margin:auto}
-.pay-card{background:#fff;padding:20px;border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,.06);font-size:16px}
-.pay-card b{font-size:20px}
-footer{background:#111;color:#aaa;text-align:center;padding:28px 15px;font-size:15px;line-height:1.9}
-footer b{color:#d4af37;font-size:17px}
-.live{color:#22c55e;font-size:14px;font-weight:800}
-.best-badge{position:absolute;top:12px;left:12px;background:#ff3b30;color:#fff;font-size:12px;font-weight:800;padding:6px 12px;border-radius:20px;z-index:2}
-.slider-box{max-width:1200px;margin:0 18px;overflow:hidden;border-radius:20px;position:relative;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.1)}
-.slides{display:flex;transition:transform .7s ease}
-.slide{min-width:100%;text-align:center;padding:14px 14px 18px}
-.slide img{width:100%;height:440px;object-fit:cover;border-radius:16px}
-.slide h3{font-size:28px;margin:14px 0 4px}
-.slide p{color:#777;font-size:16px}
-.dots{text-align:center;margin:14px 0 5px}
-.dot{height:12px;width:12px;background:#ddd;border-radius:50%;display:inline-block;margin:0 5px;cursor:pointer}
-.dot.active{background:#000;width:32px;border-radius:10px}
-.arrow{position:absolute;top:42%;background:#000;color:#fff;border:none;font-size:22px;padding:11px 16px;border-radius:50%;cursor:pointer;opacity:.85}
-.prev{left:14px}.next{right:14px}
-.header-search{flex:1;max-width:520px;display:flex;gap:8px}
-.header-search input{flex:1;padding:14px 18px;border:none;border-radius:25px;font-size:16px;outline:none;background:#fff}
-.header-search button{background:#d4af37;border:none;padding:0 22px;border-radius:25px;font-weight:800;font-size:16px;cursor:pointer}
-.nav-bar{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;background:#fff;padding:14px 14px;margin:0 -20px;border-top:1px solid #eee}
-.nav-bar button{border:none;background:transparent;padding:13px 20px;cursor:pointer;font-weight:700;font-size:17px;color:#333;border-radius:25px;white-space:nowrap}
-.nav-bar button:hover,.nav-bar button.active{background:#111;color:#d4af37}
-.cat-bar{display:flex;gap:10px;overflow-x:auto;white-space:nowrap;padding:14px 18px;max-width:1200px;margin:auto}
-.cat-btn{padding:12px 24px;border:1px solid #ddd;background:#fff;border-radius:25px;cursor:pointer;font-weight:700;font-size:16px;white-space:nowrap}
-.cat-btn.active{background:#111;color:#d4af37;border-color:#111}
-.page{display:none}.page.active{display:block}
-.cat-big{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:0 18px;max-width:1200px;margin:auto}
-.cat-big div{background:#fff;padding:30px;border-radius:18px;text-align:center;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.06);font-weight:800;font-size:21px}
-.cat-big div span{display:block;font-size:15px;color:#888;font-weight:400;margin-top:8px}
-#orderModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:999;justify-content:center;align-items:center;padding:15px}
-.modalBox{background:#fff;width:100%;max-width:340px;border-radius:14px;padding:16px;max-height:88vh;overflow-y:auto}
-.modalBox h2{text-align:center;margin-bottom:4px;font-size:19px}
-.modalBox p{text-align:center;color:#777;font-size:13px;margin-bottom:12px}
-.modalBox input,.modalBox select,.modalBox textarea{width:100%;padding:10px;margin:5px 0;border:1px solid #ddd;border-radius:8px;font-size:14px;outline:none}
-.confirmBtn{background:#111;color:#D4AF37;border:none;padding:11px;width:100%;border-radius:9px;font-weight:800;font-size:14px;margin-top:8px;cursor:pointer}
-.closeBtn{background:#eee;border:none;padding:9px;width:100%;border-radius:9px;margin-top:6px;cursor:pointer;font-size:14px}
-.success{text-align:center;padding:15px;display:none}.success h2{color:green}
-.qty-row{display:flex;align-items:center;justify-content:space-between;background:#F9F3E8;border-radius:10px;padding:6px 10px;margin:6px 0}
-.qty-btns{display:flex;align-items:center;gap:10px}
-.qty-btns button{width:34px;height:34px;border:none;background:#111;color:#D4AF37;font-size:18px;font-weight:800;border-radius:8px;cursor:pointer}
-.qty-btns span{font-size:16px;font-weight:800;min-width:24px;text-align:center}
-.review-box{background:#fdf8f2;border-radius:12px;padding:12px;margin-top:8px;border:1px solid #eee}
-.review-box b{font-size:14px}.review-box p{font-size:14px;color:#555;margin-top:3px;line-height:1.5}
-.star-btn{font-size:26px;background:none;border:none;cursor:pointer;color:#ddd}
-.star-btn.active{color:#f5a623}
-@media(max-width:700px){
-.top-row{justify-content:center}.header-search{order:3;max-width:100%;flex-basis:100%}
-header h1{font-size:26px}.slide img{height:280px}.hero{padding:60px 15px 65px}.hero h2{font-size:36px}
-.grid{grid-template-columns:repeat(2,1fr) !important;gap:10px !important;padding:0 10px 10px !important}
-.card img{height:160px !important}.card-body{padding:10px !important}.card-body h3{font-size:14px !important}
-.order{padding:8px !important;font-size:13px !important}
-}
-.offer-badge{position:absolute;top:12px;right:12px;background:#ff3b30;color:#fff;font-size:13px;font-weight:800;padding:6px 10px;border-radius:20px;z-index:2}
-.top-offer-bar{background:#ff3b30;color:#fff;text-align:center;padding:12px 10px;font-weight:800;font-size:16px;position:sticky;top:0;z-index:200;display:none}
-/* OPENING PAGE */
-#openingPage{position:fixed;inset:0;background:linear-gradient(160deg,#000 0%,#1a1200 60%,#3a2a00 100%);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:#fff;transition:all .6s ease}
-#openingPage.hide{opacity:0;visibility:hidden;transform:scale(1.05)}
-.open-logo{font-size:52px;font-weight:900;letter-spacing:6px;color:#d4af37;line-height:1}
-.open-logo span{display:block;font-size:13px;letter-spacing:10px;color:#fff;margin-top:8px;font-weight:400}
-.open-line{width:70px;height:3px;background:#d4af37;margin:22px auto;border-radius:10px}
-.open-tag{font-size:18px;color:#e8d9a0;line-height:1.6;max-width:420px}
-.open-btn{background:#d4af37;color:#000;border:none;padding:16px 42px;border-radius:30px;font-weight:900;font-size:18px;cursor:pointer;margin-top:28px;box-shadow:0 10px 30px rgba(212,175,55,.4)}
-.open-btn:hover{transform:scale(1.05)}
-.open-small{margin-top:18px;font-size:14px;color:#aaa;line-height:1.6}
-.open-cats{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:20px}
-.open-cats span{background:rgba(255,255,255,.1);border:1px solid rgba(212,175,55,.4);padding:8px 16px;border-radius:20px;font-size:13px;color:#fff}
-.open-whatsapp{margin-top:22px;background:#25D366;color:#fff;text-decoration:none;padding:12px 24px;border-radius:25px;font-weight:700;font-size:15px;display:inline-block}
-@media(max-width:700px){.open-logo{font-size:38px;letter-spacing:4px}}
+body{background:#000;color:#fff}
+a{color:#fff;text-decoration:none}
+.topbar{background:#d4af37;color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px;letter-spacing:1px}
+header{position:sticky;top:0;z-index:100;background:#000;border-bottom:1px solid #222;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.logo{font-size:28px;font-weight:900;letter-spacing:4px}.logo span{color:#d4af37}
+header nav{display:flex;gap:18px;font-size:13px;font-weight:700;overflow-x:auto;white-space:nowrap}
+header nav a{color:#ccc} header nav a.active{color:#d4af37}
+.search{flex:1;max-width:380px;display:flex;background:#111;border:1px solid #222;border-radius:25px;overflow:hidden}
+.search input{flex:1;background:transparent;border:none;padding:11px 14px;color:#fff;outline:none}
+.search button{background:#d4af37;border:none;padding:0 16px;font-weight:800;cursor:pointer}
+.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,#000 30%,#0a1a2e 70%,#1a2a00);padding:50px 18px;display:flex;align-items:center;gap:20px;max-width:1200px;margin:18px auto;border-radius:20px}
+.hero-text{flex:1}.hero-text small{color:#d4af37;letter-spacing:3px;font-weight:800}.hero-text h1{font-size:52px;line-height:1;margin:10px 0}.hero-text h1 i{font-family:serif;font-weight:400;color:#d4af37}
+.hero-text p{color:#aaa;margin:10px 0 20px}
+.hero-btn{background:#d4af37;color:#000;padding:14px 28px;border-radius:25px;font-weight:900;border:none;font-size:16px;cursor:pointer}
+.hero-btn2{background:transparent;color:#fff;border:1px solid #fff;padding:13px 22px;border-radius:25px;font-weight:700;margin-left:8px;cursor:pointer}
+.hero-img{flex:1;text-align:center}.hero-img img{width:100%;max-width:420px;border-radius:18px;box-shadow:0 20px 50px rgba(212,175,55,.3)}
+.section{max-width:1200px;margin:auto;padding:24px 16px 6px}
+.section h2{font-size:26px}.section p{color:#888;font-size:13px;margin-top:4px}
+.cat-row{display:flex;gap:14px;overflow-x:auto;padding:16px;max-width:1200px;margin:auto}
+.cat-card{min-width:150px;background:#111;border:1px solid #222;border-radius:16px;overflow:hidden;text-align:center;cursor:pointer;flex:1}
+.cat-card img{width:100%;height:130px;object-fit:cover}.cat-card b{display:block;padding:10px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:14px 16px;max-width:1200px;margin:auto}
+.card{background:#111;border:1px solid #222;border-radius:16px;overflow:hidden;position:relative}
+.card img{width:100%;height:220px;object-fit:cover;cursor:pointer}
+.card-body{padding:12px}.card-body h3{font-size:15px;cursor:pointer;min-height:38px}
+.price{color:#d4af37;font-weight:800;font-size:17px}.old{color:#777;text-decoration:line-through;font-size:13px;margin-left:5px}
+.badge{position:absolute;top:10px;left:10px;background:#ff3b30;color:#fff;font-size:11px;padding:5px 10px;border-radius:20px;font-weight:800}
+.badge2{position:absolute;top:10px;right:10px;background:#d4af37;color:#000;font-size:11px;padding:5px 10px;border-radius:20px;font-weight:800}
+.addbtn{width:100%;background:#fff;color:#000;border:none;padding:10px;border-radius:10px;font-weight:800;margin-top:10px;cursor:pointer}
+.addbtn:hover{background:#d4af37}
+.banner{max-width:1200px;margin:18px auto;background:linear-gradient(90deg,#ff5e00,#ff0055,#5e00ff);border-radius:20px;padding:30px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.banner h2{font-size:34px}.banner button{background:#000;color:#fff;border:none;padding:13px 26px;border-radius:25px;font-weight:800;cursor:pointer}
+.timer-box{background:#111;border:1px solid #d4af37;border-radius:12px;padding:12px;margin:12px 0;text-align:center}
+.timer-box b{color:#d4af37;font-size:20px;letter-spacing:2px}
+.stock-bar{height:8px;background:#222;border-radius:10px;overflow:hidden;margin:8px 0}.stock-fill{height:100%;background:#ff3b30;width:70%}
+.wa-float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:999;box-shadow:0 10px 25px rgba(0,0,0,.5);text-decoration:none}
+footer{background:#0a0a0a;text-align:center;padding:30px 15px;color:#777;font-size:13px;line-height:1.8;border-top:1px solid #222}
+footer b{color:#d4af37;font-size:16px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:1000;display:none;align-items:center;justify-content:center;padding:12px}
+.modalBox{background:#111;width:100%;max-width:880px;border-radius:18px;overflow:hidden;max-height:92vh;overflow-y:auto;border:1px solid #333}
+.detail-flex{display:flex;gap:0;flex-wrap:wrap}.detail-flex img{flex:1;min-width:300px;max-height:480px;object-fit:cover}.detail-info{flex:1;min-width:300px;padding:22px}
+.detail-info h2{font-size:26px}.detail-info p{color:#aaa;line-height:1.6;margin:10px 0;font-size:14px}
+.qty{display:flex;align-items:center;gap:12px;margin:12px 0}.qty button{width:36px;height:36px;background:#fff;color:#000;border:none;border-radius:8px;font-weight:900;font-size:18px;cursor:pointer}
+.orderBox{background:#fff;color:#000;width:100%;max-width:340px;border-radius:14px;padding:16px}
+.orderBox input,.orderBox select,.orderBox textarea{width:100%;padding:10px;margin:5px 0;border:1px solid #ddd;border-radius:8px}
+.orderBox button{width:100%;background:#000;color:#d4af37;padding:12px;border:none;border-radius:9px;font-weight:800;margin-top:8px;cursor:pointer}
+@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.hero{flex-direction:column;text-align:center;padding:30px 16px}.hero-text h1{font-size:36px}.grid{grid-template-columns:repeat(2,1fr) !important;gap:10px}.card img{height:150px}.detail-flex img{min-width:100%;max-height:300px}}
 </style>
 </head>
-<body data-theme="emerald">
-<!-- OPENING PAGE -->
-<div id="openingPage">
-  <div style="font-size:40px">👑</div>
-  <div class="open-logo">AURELVO<span>COLLECTION</span></div>
-  <div class="open-line"></div>
-  <p class="open-tag">Premium Quality Watches, Suits,<br>Jewelry, Shoes & Perfume<br>Ab Pakistan ke har ghar me!</p>
-  <div class="open-cats">
-    <span>⌚ Watches</span>
-    <span>👔 Suits</span>
-    <span>💍 Jewelry</span>
-    <span>👟 Shoes</span>
-    <span>🌸 Perfume</span>
-  </div>
-  <button class="open-btn" onclick="closeOpening()">🛍️ SHOP NOW →</button>
-  <a class="open-whatsapp" href="https://wa.me/923098890935?text=Hello! I want to order from Aurelvo Collection.">💬 Chat on WhatsApp</a>
-  <p class="open-small">📍 Kanganpur • Cash on Delivery Available • All Pakistan Delivery<br>⭐ 4.9 Rated • 1000+ Happy Customers</p>
-</div>
-<div class="top-offer-bar" id="offerBar"></div>
+<body>
+<div class="topbar">🔥 FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY AVAILABLE ALL PAKISTAN</div>
 <header>
-<div class="top-row">
-<h1>AURELVO<span>COLLECTION • KANGANPUR</span></h1>
-<div class="header-search">
-<input type="search" id="searchInput" placeholder="Search products..." onkeydown="if(event.key==='Enter')filterProducts()">
-<button onclick="filterProducts()">Search</button>
-</div>
-<select id="themeSelect" onchange="setTheme(this.value)" style="padding:12px 14px;border-radius:25px;border:none;font-weight:800;cursor:pointer;background:#fff;color:#111">
-<option value="gold">✨ Gold Theme</option><option value="navy">💙 Royal Navy</option><option value="emerald" selected>💚 Emerald Luxury</option><option value="snow">🤍 Snow White</option><option value="maroon">❤️ Maroon Royal</option>
-</select>
-<button class="btn" onclick="checkPassword()">+ Add Product</button>
-</div>
-<div class="nav-bar" id="navBar">
-<button class="active" onclick="goNav('home',this)">Home</button>
-<button onclick="goNav('all',this)">Shop All Products</button>
-<button onclick="goNav('categories',this)">Categories</button>
-<button onclick="goNav('best',this)">Best Sellers</button>
-<button onclick="goNav('free',this)">Free Products</button>
-<button onclick="goNav('about',this)">About Us</button>
-<button onclick="goNav('contact',this)">Contact Us</button>
-<button onclick="goNav('help',this)">Help Center</button>
-</div>
+<div class="logo">AUREL<span>VO</span></div>
+<nav><a href="#" class="active" onclick="goNav('home',this)">HOME</a><a href="#" onclick="goNav('all',this)">SHOP</a><a href="#" onclick="goNav('categories',this)">CATEGORIES</a><a href="#" onclick="goNav('best',this)">BEST SELLERS</a><a href="#" onclick="goNav('about',this)">ABOUT</a></nav>
+<div class="search"><input id="searchInput" placeholder="Search watches, suits, perfume..." onkeydown="if(event.key==='Enter')filterProducts()"><button onclick="filterProducts()">Search</button></div>
+<button onclick="checkPassword()" style="background:#d4af37;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer">+ Add</button>
 </header>
-<div id="page-home" class="page active">
-<div class="hero"><h2>Aurelvo Collection</h2><p id="heroCats">Watches • Suits • Jewelry • Shoes • Perfume</p><p style="margin-top:12px;font-size:16px;color:#fff">WhatsApp: 03098890935 • <span class="live">● LIVE</span></p></div>
-<div class="section"><h2>Our Collection</h2></div>
-<div style="max-width:1200px;margin:auto"><div class="slider-box"><div class="slides" id="mySlides">
-<div class="slide"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"><h3>Luxury Watches</h3><p>Premium Quality Collection</p></div>
-<div class="slide"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80"><h3>Elegant Suits</h3><p>Stylish & Premium Suits</p></div>
-<div class="slide"><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"><h3>Beautiful Jewelry</h3><p>Gold & Artificial Jewelry</p></div>
-<div class="slide"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"><h3>Trendy Shoes</h3><p>Comfortable & Stylish</p></div>
-</div><button class="arrow prev" onclick="moveSlide(-1)">❮</button><button class="arrow next" onclick="moveSlide(1)">❯</button></div>
-<div class="dots"><span class="dot active" onclick="goSlide(0)"></span><span class="dot" onclick="goSlide(1)"></span><span class="dot" onclick="goSlide(2)"></span><span class="dot" onclick="goSlide(3)"></span></div></div>
-<div class="section"><h2>Our Live Products</h2><p style="color:#888;font-size:14px">Live From Sheet - Most Sold On Top</p></div>
+
+<!-- HERO LIKE VIDEO -->
+<div class="hero">
+<div class="hero-text"><small>OUR NEW</small><h1>COSMETICS<br><i>COLLECTION</i></h1><p>Premium Quality Watches, Suits, Jewelry, Shoes & Perfume. Ab Pakistan ke har ghar me - Cash on Delivery.</p><button class="hero-btn" onclick="goNav('all')">Shop Now →</button><button class="hero-btn2" onclick="goNav('categories')">Shop by Category</button><p style="margin-top:16px;color:#d4af37">⭐ 4.9 Rated • 1000+ Happy Customers • 📍 Kanganpur</p></div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80"></div>
+</div>
+
+<div class="section"><h2>Shop by Category</h2><p>Apni pasand ki category select karo</p></div>
+<div class="cat-row" id="catRow"></div>
+
+<div class="section"><h2>🔥 Hot Selling</h2><p>Most Sold Products - Customers ki first choice</p></div>
 <div class="grid" id="homeGrid"></div>
-</div>
-<div id="page-shop" class="page">
-<div class="section"><h2 id="shopTitle">Shop All Products</h2><p style="color:#888;font-size:14px">Most sold on top - Auto Ranking!</p></div>
-<div class="cat-bar" id="catBar"><button class="cat-btn active" data-cat="all" onclick="setCat('all',this)">All (0)</button></div>
-<p id="resultCount" style="max-width:1200px;margin:auto;padding:0 18px 10px;color:#888;font-size:14px"></p>
-<div class="grid" id="grid"><p style="padding:10px;color:#888">Loading products...</p></div>
-</div>
-<div id="page-categories" class="page">
-<div class="section"><h2>Categories</h2><p style="color:#888;font-size:14px">Click any category to see its products.</p></div>
-<div class="cat-big" id="catBig"><p style="padding:15px;color:#888">Loading categories...</p></div>
-</div>
-<div id="page-best" class="page">
-<div class="section"><h2>Best Sellers</h2><p style="color:#888;font-size:14px">Only products you marked as YES in BestSeller column!</p></div>
-<div class="grid" id="bestPageGrid"></div>
-</div>
-<div id="page-about" class="page">
-<div class="section"><h2>About Us</h2></div>
-<div class="info-box"><h3>Aurelvo Collection</h3><p>Aurelvo Collection is a trusted online shop from Kanganpur. We provide our customers with best quality Watches, Suits, Jewelry, Shoes and Perfume at affordable prices.</p><p>Our goal is to deliver good quality products to every home in Pakistan, right at your doorstep!</p><p>Thank you for choosing Aurelvo!</p></div>
-<div class="section"><h2>Payment Method</h2></div>
-<div class="pay-box">
-<div class="pay-card"><b>JazzCash</b><br>Number: 03098890935<br><span style="color:#777;font-size:14px">Send payment screenshot on WhatsApp</span></div>
-<div class="pay-card"><b>EasyPaisa</b><br>Number: 03289598403<br><span style="color:#777;font-size:14px">Send payment screenshot on WhatsApp</span></div>
-<div class="pay-card"><b>Cash on Delivery</b><br>Pay at your home<br><span style="color:#777;font-size:14px">Pay when you receive your product</span></div>
-</div>
-<div class="section"><h2>Delivery Info</h2></div>
-<div class="info-box"><p><b>Delivery Charges:</b> Rs 250</p><p><b>Delivery Time:</b> 3 to 5 Business Days</p><p><b>Delivery:</b> All Pakistan Delivery Available</p></div>
-</div>
-<div id="page-contact" class="page">
-<div class="section"><h2>Contact Us</h2></div>
-<div class="info-box"><p>Email: aurelvo.collections@gmail.com</p><p>WhatsApp: 03098890935</p><p>Location: Kanganpur, Pakistan</p><p>Timing: 9:00 AM to 9:00 PM</p><p style="margin-top:10px"><a href="https://wa.me/923098890935?text=Hello! I want to order from Aurelvo Collection." style="background:#25D366;color:#fff;padding:12px 22px;border-radius:20px;text-decoration:none;font-weight:700;display:inline-block">Chat on WhatsApp</a></p></div>
-</div>
-<div id="page-help" class="page">
-<div class="section"><h2>Help Center</h2></div>
-<div class="info-box"><p><b>How to order?</b> Click Order Now, select Qty, fill Name, Phone, City, Address and Confirm.</p><p><b>Payment?</b> JazzCash / EasyPaisa / Cash on Delivery</p><p><b>Delivery?</b> 3 to 5 days, All Pakistan</p><p><b>Return?</b> Contact us on WhatsApp: 03098890935</p></div>
+
+<div class="banner"><div><small style="letter-spacing:3px;font-weight:800">NEW COLLECTION</small><h2>SMART WATCH</h2><p>Up to 40% OFF - Limited Time Offer</p></div><button onclick="openCat('watches')">SHOP NOW →</button></div>
+
+<div class="section"><h2 id="shopTitle">Shop All Products</h2></div>
+<div style="max-width:1200px;margin:auto;padding:0 16px;display:flex;gap:8px;overflow-x:auto" id="catBar"></div>
+<div class="grid" id="grid"></div>
+
+<div class="section"><h2>Why Aurelvo?</h2></div>
+<div style="max-width:1200px;margin:auto;padding:0 16px 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px">
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>🚚 Fast Delivery</b><p style="color:#888;font-size:13px;margin-top:6px">3 to 5 Days All Pakistan</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💵 Cash on Delivery</b><p style="color:#888;font-size:13px;margin-top:6px">Pehle product dekho, phir paisa do</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>✅ Best Quality</b><p style="color:#888;font-size:13px;margin-top:6px">100% Checked Products</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💬 WhatsApp Support</b><p style="color:#888;font-size:13px;margin-top:6px">03098890935 - 9AM to 9PM</p></div>
 </div>
 
-<div id="orderModal"><div class="modalBox"><div id="formBox">
-<h2>Place Your Order</h2><p id="selectedProduct">Product - Rs 0</p>
-<div class="qty-row"><b>Quantity:</b><div class="qty-btns"><button type="button" onclick="changeQty(-1)">-</button><span id="qtyDisplay">1</span><button type="button" onclick="changeQty(1)">+</button></div></div>
-<p id="totalDisplay" style="font-weight:800;color:#111;font-size:15px;line-height:1.7">Total: Rs 0</p>
-<input id="cSize" placeholder="Size - M / L / XL / 42" style="display:none">
-<input id="cColor" placeholder="Color - Black / White" style="display:none">
-<input id="cName" placeholder="Your Name *">
-<input id="cPhone" placeholder="Mobile Number * - 0300-1234567" type="tel">
-<input id="cCity" placeholder="City * - Kanganpur">
-<textarea id="cAddress" placeholder="Complete Address * - House / Street" rows="2"></textarea>
-<select id="cPayment"><option value="COD">Cash on Delivery (COD)</option><option value="JazzCash">JazzCash</option><option value="Easypaisa">Easypaisa</option></select>
-<button class="confirmBtn" id="confirmBtn" onclick="confirmOrder()">Confirm Order ✅</button>
-<button class="closeBtn" onclick="closeModal()">Cancel</button>
-</div>
-<div id="successBox" class="success"><h2>✅ Order Received!</h2><p id="successQtyText">Thank you! We will contact you soon.</p><p style="font-size:12px;color:#999">Order ID: <span id="showOrderId"></span></p><button class="confirmBtn" onclick="closeModal()">Continue Shopping</button></div>
-</div></div>
+<a class="wa-float" href="https://wa.me/923098890935?text=Hello! I want to order from Aurelvo Collection.">💬</a>
+<footer><b>AURELVO COLLECTION</b><br>Kanganpur, Pakistan | WhatsApp: 03098890935 | Email: aurelvo.collections@gmail.com<br>JazzCash: 03098890935 • Easypaisa: 03289598403 • Cash on Delivery<br>© 2026 Aurelvo Collection - All Rights Reserved</footer>
 
-<div id="detailModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:1000;justify-content:center;align-items:center;padding:15px">
-  <div style="background:#fff;width:100%;max-width:470px;border-radius:18px;overflow:hidden;max-height:92vh;overflow-y:auto">
-    <img id="dImg" src="" style="width:100%;height:300px;object-fit:cover">
-    <div style="padding:20px">
-      <h2 id="dName" style="font-size:22px"></h2>
-      <p id="dCat" style="color:#888;margin:8px 0;font-size:14px"></p>
-      <p id="dDesc" style="color:#555;line-height:1.6"></p>
-      <div id="dPrice" style="color:#b8860b;font-weight:800;font-size:22px;margin-top:10px"></div>
-      <p id="dAvgRating" style="margin-top:8px;font-size:15px;color:#f5a623;font-weight:700"></p>
-      <p style="margin-top:10px;font-size:14px">Delivery: Rs 250 • Cash on Delivery Available<br>WhatsApp: 03098890935</p>
-      <button id="dOrderBtn" style="width:100%;background:#111;color:#D4AF37;border:none;padding:10px;border-radius:9px;font-weight:700;font-size:14px;margin-top:12px;cursor:pointer">Order Now 🛒</button>
-      <hr style="margin:18px 0;border:none;border-top:1px solid #eee">
-      <h3 style="font-size:18px">⭐ Customer Reviews</h3>
-      <div id="dReviews" style="margin-top:10px"></div>
-      <div style="background:#fdf8f2;padding:14px;border-radius:12px;margin-top:10px">
-        <b style="font-size:15px">Write a Review</b>
-        <div style="margin:8px 0"><button class="star-btn" onclick="setStars(1)">★</button><button class="star-btn" onclick="setStars(2)">★</button><button class="star-btn" onclick="setStars(3)">★</button><button class="star-btn" onclick="setStars(4)">★</button><button class="star-btn" onclick="setStars(5)">★</button></div>
-        <input id="rName" placeholder="Your Name" style="width:100%;padding:11px;border:1px solid #ddd;border-radius:9px;margin-bottom:8px">
-        <textarea id="rText" placeholder="How was this product? Write your honest review..." rows="2" style="width:100%;padding:11px;border:1px solid #ddd;border-radius:9px"></textarea>
-        <button onclick="submitReview()" style="width:100%;background:#111;color:#D4AF37;border:none;padding:12px;border-radius:9px;font-weight:800;margin-top:8px;cursor:pointer">Submit Review</button>
-      </div>
-      <button onclick="closeDetail()" style="width:100%;background:#eee;border:none;padding:11px;border-radius:10px;margin-top:12px;cursor:pointer">Close</button>
-    </div>
-  </div>
-</div>
+<!-- PRODUCT DETAIL MODAL LIKE SHOPIFY -->
+<div id="detailModal" class="modal"><div class="modalBox"><div class="detail-flex"><img id="dImg" src=""><div class="detail-info"><h2 id="dName"></h2><p id="dCat"></p><div id="dPrice" style="font-size:24px;color:#d4af37;font-weight:800"></div><p id="dAvg"></p><p id="dDesc"></p><div class="timer-box">⏰ OFFER ENDS IN<br><b id="timerText">23 : 59 : 42</b><p style="font-size:12px;color:#888">Hurry! Limited Stock Left</p></div><div class="stock-bar"><div class="stock-fill"></div></div><p style="font-size:13px;color:#ff6b6b">🔥 Only 7 left in stock - 23 people are viewing this</p><div class="qty"><b>Qty:</b><button onclick="changeQty(-1)">-</button><span id="qtyDisplay">1</span><button onclick="changeQty(1)">+</button></div><button onclick="buyNowFromDetail()" style="width:100%;background:#d4af37;color:#000;padding:14px;border:none;border-radius:10px;font-weight:900;font-size:16px;cursor:pointer;margin-top:6px">ADD TO CART - ORDER NOW 🛒</button><a id="waLink" href="#" target="_blank" style="display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:10px;font-weight:800;margin-top:8px">💬 Order on WhatsApp</a><button onclick="closeDetail()" style="width:100%;background:#222;color:#fff;padding:11px;border:none;border-radius:10px;margin-top:8px;cursor:pointer">Close</button><div id="dReviews" style="margin-top:16px"></div><div style="background:#1a1a1a;padding:12px;border-radius:10px;margin-top:10px"><b>Write a Review</b><div style="margin:8px 0"><button class="star-btn" onclick="setStars(1)">★</button><button class="star-btn" onclick="setStars(2)">★</button><button class="star-btn" onclick="setStars(3)">★</button><button class="star-btn" onclick="setStars(4)">★</button><button class="star-btn" onclick="setStars(5)">★</button></div><input id="rName" placeholder="Your Name" style="width:100%;padding:10px;background:#000;color:#fff;border:1px solid #333;border-radius:8px;margin-bottom:6px"><textarea id="rText" placeholder="Review..." rows="2" style="width:100%;padding:10px;background:#000;color:#fff;border:1px solid #333;border-radius:8px"></textarea><button onclick="submitReview()" style="width:100%;background:#d4af37;color:#000;padding:11px;border:none;border-radius:8px;font-weight:800;margin-top:6px;cursor:pointer">Submit Review</button></div></div></div></div></div>
 
-<footer><b>AURELVO COLLECTION</b><br>Kanganpur, Pakistan | WhatsApp: 03098890935<br>© 2026 Aurelvo Collection - All Rights Reserved</footer>
+<!-- ORDER MODAL -->
+<div id="orderModal" class="modal"><div class="orderBox"><div id="formBox"><h2 style="text-align:center">Place Your Order</h2><p id="selectedProduct" style="text-align:center;color:#777;font-size:13px"></p><p id="totalDisplay" style="font-weight:800;margin:10px 0"></p><input id="cSize" placeholder="Size" style="display:none"><input id="cColor" placeholder="Color" style="display:none"><input id="cName" placeholder="Your Name *"><input id="cPhone" placeholder="Mobile *"><input id="cCity" placeholder="City *"><textarea id="cAddress" placeholder="Complete Address *" rows="2"></textarea><select id="cPayment"><option value="COD">Cash on Delivery</option><option value="JazzCash">JazzCash</option><option value="Easypaisa">Easypaisa</option></select><button id="confirmBtn" onclick="confirmOrder()">Confirm Order ✅</button><button onclick="closeModal()" style="background:#eee;color:#000">Cancel</button></div><div id="successBox" style="display:none;text-align:center;padding:15px"><h2 style="color:green">✅ Order Received!</h2><p id="successQtyText"></p><p>Order ID: <span id="showOrderId"></span></p><button onclick="closeModal()">Continue Shopping</button></div></div></div>
+
 <script>
 const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1469332574&single=true&output=csv";
 const SHEET_EDIT_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pubhtml";
 const ORDER_URL = "https://script.google.com/macros/s/AKfycbxeFVQWRD-uNZ9ioLa_HnFodJk3ZazpR5ShKPKl7u2afb-XVNUKwnYsOIaEiLLlkaAH/exec";
-const MY_PASSWORD = "Aurelvo123";
-const DELIVERY_CHARGE = 250;
-let currentReviewProduct = "";
-let selectedStars = 5;
-function setTheme(theme){document.body.setAttribute('data-theme',theme);localStorage.setItem('aurelvo_theme',theme);}
-let savedTheme = localStorage.getItem('aurelvo_theme') || 'emerald';
-document.body.setAttribute('data-theme', savedTheme);
-document.addEventListener('DOMContentLoaded', ()=>{let s=document.getElementById('themeSelect');if(s) s.value=savedTheme;});
-let allProducts = [];let currentCat = 'all';let currentMode = 'all';let currentProduct = null;let currentQty = 1;let globalOfferPercent = 0;let globalOfferText = '';
-function checkPassword(){let p = prompt("Enter Admin Password:");if(p === MY_PASSWORD){window.open(SHEET_EDIT_URL, "_blank");}else if(p !== null){alert("Wrong Password! Only Admin can add.");}}
-let idx=0;
-function showSlide(n){let s=document.getElementById('mySlides');idx=(n+4)%4;s.style.transform=`translateX(-${idx*100}%)`;document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===idx));}
-function moveSlide(n){showSlide(idx+n);resetTimer();}
-function goSlide(n){showSlide(n);resetTimer();}
-let timer=setInterval(()=>showSlide(idx+1),4000);
-function resetTimer(){clearInterval(timer);timer=setInterval(()=>showSlide(idx+1),4000);}
-function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
-function goNav(type,btn){document.querySelectorAll('.nav-bar button').forEach(b=>b.classList.remove('active'));if(btn) btn.classList.add('active');document.getElementById('searchInput').value='';if(type==='home'){showPage('page-home');return;}if(type==='categories'){showPage('page-categories');return;}if(type==='best'){currentMode='best';showPage('page-best');renderBestPage();return;}if(type==='about'){showPage('page-about');return;}if(type==='contact'){showPage('page-contact');return;}if(type==='help'){showPage('page-help');return;}if(type==='all'){currentMode='all';currentCat='all';document.getElementById('shopTitle').innerText='Shop All Products';}if(type==='free'){currentMode='free';document.getElementById('shopTitle').innerText='Free Products';}syncCatBtn();showPage('page-shop');filterProducts();}
-function openCat(cat){currentCat=cat.toLowerCase();currentMode='all';document.getElementById('shopTitle').innerText=cat;syncCatBtn();showPage('page-shop');filterProducts();document.querySelectorAll('.nav-bar button').forEach(b=>b.classList.remove('active'));}
-function syncCatBtn(){document.querySelectorAll('.cat-btn').forEach(b=>b.classList.toggle('active',b.getAttribute('data-cat')===currentCat));}
-function setCat(cat,btn){currentCat=cat;currentMode='all';document.getElementById('shopTitle').innerText='Shop All Products';document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');filterProducts();}
-function getCategories(){let map={};allProducts.forEach(p=>{let raw=(p.cat||'').trim();if(!raw)return;let key=raw.toLowerCase();if(!map[key])map[key]={name:raw,count:0};map[key].count++;});return Object.values(map).sort((a,b)=>b.count-a.count);}
-function updateOfferBar(){let bar=document.getElementById('offerBar');if(!bar) return;let offer='';for(let p of allProducts){let v=p.offerbar||p.offer||p["offer bar"]||p.banner||"";if(v&&v.trim()){offer=v.trim();break;}}globalOfferText=offer;globalOfferPercent=0;if(offer){let m=offer.match(/(\d+)\s*%/);if(m) globalOfferPercent=parseInt(m[1])||0;if(globalOfferPercent>90) globalOfferPercent=0;bar.innerText=offer;bar.style.display='block';}else{bar.style.display='none';}}
-function updateCatCounts(){let cats=getCategories();let heroEl=document.getElementById('heroCats');if(heroEl&&cats.length)heroEl.innerText=cats.map(c=>c.name).join(' • ');let bar=document.getElementById('catBar');if(bar){let html=`<button class="cat-btn ${currentCat==='all'?'active':''}" data-cat="all" onclick="setCat('all',this)">All (${allProducts.length})</button>`;cats.forEach(c=>{let key=c.name.toLowerCase();html+=`<button class="cat-btn ${currentCat===key?'active':''}" data-cat="${key}" onclick="setCat('${key}',this)">${c.name} (${c.count})</button>`;});bar.innerHTML=html;}let big=document.getElementById('catBig');if(big){if(!cats.length){big.innerHTML='<p style="padding:15px;color:#888">No category yet. Add product from Sheet!</p>';}else{big.innerHTML=cats.map(c=>{let safe=c.name.replace(/'/g,"");return `<div onclick="openCat('${safe}')">${c.name}<span>${c.count} Products</span></div>`;}).join('');}}}
-function getReviews(productName){ try{ return JSON.parse(localStorage.getItem("reviews_"+productName) || "[]"); }catch(e){ return []; } }
-function getAvgStars(productName){ let r=getReviews(productName); if(!r.length) return ""; let avg=r.reduce((a,b)=>a+b.stars,0)/r.length; return "★ ".repeat(Math.round(avg)) + " " + avg.toFixed(1) + " ("+r.length+" Reviews)"; }
-function renderReviews(productName){
-  let list=getReviews(productName);
-  let box=document.getElementById("dReviews");
-  document.getElementById("dAvgRating").innerText = getAvgStars(productName) || "No reviews yet - Be the first!";
-  if(!list.length){ box.innerHTML='<p style="color:#888;font-size:14px">No reviews yet for this product.</p>'; return; }
-  box.innerHTML=list.map(r=>`<div class="review-box"><b>${r.name}</b> <span style="color:#f5a623">${"★".repeat(r.stars)}</span><p>${r.text}</p></div>`).join('');
-}
-function setStars(n){ selectedStars=n; document.querySelectorAll(".star-btn").forEach((b,i)=>b.classList.toggle("active", i<n)); }
-function submitReview(){
-  let name=document.getElementById("rName").value.trim();
-  let text=document.getElementById("rText").value.trim();
-  if(!name || !text){ alert("Please enter your name and review!"); return; }
-  let list=getReviews(currentReviewProduct);
-  list.unshift({name:name, text:text, stars:selectedStars, date:Date.now()});
-  localStorage.setItem("reviews_"+currentReviewProduct, JSON.stringify(list));
-  document.getElementById("rName").value=""; document.getElementById("rText").value="";
-  renderReviews(currentReviewProduct);
-  alert("Thank you! Your review has been added.");
-}
-function openProduct(name){
-  let p = allProducts.find(x => x.name.toLowerCase() == name.toLowerCase());
-  if(!p){ alert("Product not found!"); return; }
-  let cleanPrice = parseInt(String(p.price||0).replace(/[^0-9]/g,''))||0;
-  currentReviewProduct = p.name;
-  selectedStars = 5;
-  document.querySelectorAll(".star-btn").forEach(b=>b.classList.add("active"));
-  document.getElementById("dImg").src = p.img || 'https://via.placeholder.com/300x200?text=Aurelvo';
-  document.getElementById("dName").innerText = p.name;
-  document.getElementById("dCat").innerText = (p.cat||'') + " • " + (p.sales||0) + " Sold";
-  document.getElementById("dDesc").innerText = p.desc || 'Best Quality Product from Aurelvo Collection';
-  document.getElementById("dPrice").innerText = "Rs " + cleanPrice + " + Rs 250 Delivery";
-  document.getElementById("dOrderBtn").onclick = function(){ closeDetail(); orderNow(p.name, cleanPrice, p.size||'', p.color||''); };
-  renderReviews(p.name);
-  document.getElementById("detailModal").style.display = "flex";
-}
-function closeDetail(){ document.getElementById("detailModal").style.display = "none"; }
-function isBestSeller(p){let v = (p.bestseller || p.best || p.bestsellercol || "").toString().toLowerCase().trim();return v === 'yes' || v === 'y' || v === '1' || v === 'true' || v === 'best';}
-function cardHTML(p,i,showBest){
-let cleanPrice=parseInt(String(p.price||0).replace(/[^0-9]/g,''))||0;
-let rawOld=p.old||p["old price"]||p.oldprice||p["old_price"]||0;
-let oldPrice=parseInt(String(rawOld||0).replace(/[^0-9]/g,''))||0;
-let offPercent=0;
-if(oldPrice>cleanPrice&&cleanPrice>0){offPercent=Math.round(((oldPrice-cleanPrice)/oldPrice)*100);}
-if(offPercent===0 && globalOfferPercent>0 && cleanPrice>0){offPercent=globalOfferPercent;oldPrice=Math.round(cleanPrice/(1-globalOfferPercent/100));}
-let safeName=(p.name||'').replace(/'/g,"").replace(/"/g,'');
-let safeSize=encodeURIComponent(p.size||'');let safeColor=encodeURIComponent(p.color||'');
-let starsText=getAvgStars(p.name);
-return `<div class="card">${isBestSeller(p)?'<span class="best-badge">BEST SELLER</span>':''}${offPercent>0?`<span class="offer-badge">🔥 ${offPercent}% OFF</span>`:''}<img src="${p.img||'https://via.placeholder.com/300x200?text=Aurelvo'}" onerror="this.src='https://via.placeholder.com/300x200?text=Aurelvo'" onclick="openProduct('${safeName}')" title="Click to view detail"><div class="card-body"><h3 onclick="openProduct('${safeName}')">${p.name}</h3><div><span class="price">Rs ${cleanPrice}</span> ${oldPrice?`<span class="old">Rs ${oldPrice}</span>`:''}</div><p style="font-size:13px;color:#f5a623;font-weight:700">${starsText||'★ New Product'}</p><p style="font-size:13px;color:#777">${p.cat||''} • ${p.desc||''} • ${p.sales} Sold</p><button class="view-btn" onclick="openProduct('${safeName}')">👀 View Details & Reviews</button><button class="order" data-name="${safeName}" data-price="${cleanPrice}" data-size="${safeSize}" data-color="${safeColor}" onclick="orderNow(this.getAttribute('data-name'),parseInt(this.getAttribute('data-price')),decodeURIComponent(this.getAttribute('data-size')||''),decodeURIComponent(this.getAttribute('data-color')||''))">Order Now 🛒</button></div></div>`;}
-function renderBestPage(){let best = allProducts.filter(p=>isBestSeller(p));document.getElementById('bestPageGrid').innerHTML=best.length?best.map((p,i)=>cardHTML(p,i,true)).join(''):'<p style="padding:15px;color:#888">No Best Seller selected yet. Write YES in BestSeller column in Sheet!</p>';}
-function filterProducts(){let q=document.getElementById('searchInput').value.toLowerCase().trim();let list=[...allProducts];if(currentMode==='free'){list=list.filter(p=>parseInt(p.price||0)===0);}if(currentMode==='best'){list=allProducts.filter(p=>isBestSeller(p));}let filtered=list.filter(p=>{let matchCat=currentCat==='all'||(p.cat||'').toLowerCase().includes(currentCat);let matchSearch=!q||(p.name||'').toLowerCase().includes(q)||(p.desc||'').toLowerCase().includes(q)||(p.cat||'').toLowerCase().includes(q);return matchCat&&matchSearch;});document.getElementById('homeGrid').innerHTML=allProducts.length?allProducts.slice(0,8).map((p,i)=>cardHTML(p,i,false)).join(''):'<p style="padding:10px;color:#888">No product yet. Add from Sheet!</p>';let modeText=currentMode==='free'?' - Free Products':'';document.getElementById('resultCount').innerText=`Showing ${filtered.length} product${filtered.length===1?'':'s'}`+(currentCat!=='all'?` in ${currentCat}`:'')+modeText+(q?` for "${q}"`:'');document.getElementById('grid').innerHTML=filtered.length?filtered.map((p,i)=>cardHTML(p,i,currentMode==='all')).join(''):'<p style="padding:15px;color:#888">No product found. Try another search or category!</p>';}
-function renderHomeOnly(){document.getElementById('homeGrid').innerHTML=allProducts.length?allProducts.slice(0,8).map((p,i)=>cardHTML(p,i,false)).join(''):'<p style="padding:10px;color:#888">No product yet. Add from Sheet!</p>';document.getElementById('grid').innerHTML=allProducts.length?allProducts.map((p,i)=>cardHTML(p,i,false)).join(''):'<p style="padding:10px;color:#888">No product yet. Add from Sheet!</p>';document.getElementById('resultCount').innerText=`Showing ${allProducts.length} products`;}
-function parseCSV(text){const rows=[];let row=[],cell='',quoted=false;for(let i=0;i<text.length;i++){const ch=text[i],next=text[i+1];if(ch==='"'&&quoted&&next==='"'){cell+='"';i++;}else if(ch==='"'){quoted=!quoted;}else if(ch===','&&!quoted){row.push(cell);cell='';}else if((ch==='\n'||ch==='\r')&&!quoted){if(ch==='\r'&&next==='\n')i++;row.push(cell);cell='';if(row.some(v=>String(v).trim()))rows.push(row);row=[];}else cell+=ch;}row.push(cell);if(row.some(v=>String(v).trim()))rows.push(row);return rows;}
-async function loadSheet(){try{const res=await fetch(SHEET_CSV_URL+"&t="+Date.now());if(!res.ok)throw new Error("Sheet request failed ("+res.status+")");const rows=parseCSV(await res.text());if(!rows.length)throw new Error("Published sheet is empty");const headers=rows[0].map(h=>String(h||'').trim().toLowerCase());const products=rows.slice(1).map(vals=>{const o={};headers.forEach((h,i)=>o[h]=String(vals[i]||'').trim());return o;}).filter(p=>p.name&&p.name.toLowerCase()!=='name');products.forEach(p=>{p.sales=parseInt(p.sales||0)||0;});products.sort((a,b)=>b.sales-a.sales);allProducts=products;updateCatCounts();updateOfferBar();renderBestPage();renderHomeOnly();}catch(e){const grid=document.getElementById('grid');if(grid)grid.innerHTML='<p style="padding:10px;color:red">Products not loading. Check Google Sheet Publish to Web settings.</p>';const home=document.getElementById('homeGrid');if(home)home.innerHTML='<p style="padding:10px;color:#888">Products temporarily unavailable. Please try again later.</p>';}}
-function orderNow(n,pr,sizeVal,colorVal){
-  currentProduct={name:n,price:pr};currentQty=1;
-  let sizeInput=document.getElementById("cSize");
-  if(sizeVal && sizeVal.trim()!==""){sizeInput.style.display="block";sizeInput.placeholder="Size - "+sizeVal;sizeInput.value="";} else {sizeInput.style.display="none";sizeInput.value="";}
-  let colorInput=document.getElementById("cColor");
-  if(colorVal && colorVal.trim()!==""){colorInput.style.display="block";colorInput.placeholder="Color - "+colorVal;colorInput.value="";} else {colorInput.style.display="none";colorInput.value="";}
-  document.getElementById("qtyDisplay").innerText="1";
-  document.getElementById("selectedProduct").innerText=n+" - Rs "+pr;
-  document.getElementById("totalDisplay").innerHTML="Product: Rs "+pr+"<br>Delivery: Rs "+DELIVERY_CHARGE+"<br><b>Total: Rs "+(pr+DELIVERY_CHARGE)+"</b>";
-  document.getElementById("formBox").style.display="block";document.getElementById("successBox").style.display="none";document.getElementById("orderModal").style.display="flex";
-}
-function changeQty(val){currentQty=currentQty+val;if(currentQty<1)currentQty=1;if(currentQty>20)currentQty=20;document.getElementById("qtyDisplay").innerText=currentQty;let pTotal=currentProduct.price*currentQty;document.getElementById("totalDisplay").innerHTML="Product: Rs "+pTotal+" ("+currentQty+" x Rs "+currentProduct.price+")<br>Delivery: Rs "+DELIVERY_CHARGE+"<br><b>Total: Rs "+(pTotal+DELIVERY_CHARGE)+"</b>";}
-function closeModal(){document.getElementById("orderModal").style.display="none";}
-function confirmOrder(){let name=document.getElementById("cName").value.trim();let phone=document.getElementById("cPhone").value.trim();let city=document.getElementById("cCity").value.trim();let address=document.getElementById("cAddress").value.trim();let payment=document.getElementById("cPayment").value;let size=document.getElementById("cSize").value.trim();let color=document.getElementById("cColor").value.trim();if(!name||!phone||!city||!address){alert("Please fill all fields - Name, Phone, City, Address are required!");return;}let btn=document.getElementById("confirmBtn");btn.innerText="Sending Order...";btn.disabled=true;let finalTotal=(currentProduct.price*currentQty)+DELIVERY_CHARGE;fetch(ORDER_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({name:name,phone:phone,address:address,city:city,product:currentProduct.name,price:currentProduct.price,qty:currentQty,payment:payment,size:size,color:color,delivery:DELIVERY_CHARGE,total:finalTotal})}).then(()=>{document.getElementById("formBox").style.display="none";document.getElementById("successBox").style.display="block";document.getElementById("successQtyText").innerText="You ordered "+currentQty+" x "+currentProduct.name+(size?" ("+size+")":"")+(color?" - "+color:"")+". Product: Rs "+(currentProduct.price*currentQty)+" + Delivery Rs "+DELIVERY_CHARGE+" = Total: Rs "+finalTotal+". We will contact you soon!";document.getElementById("showOrderId").innerText="ORD-"+Date.now();document.getElementById("cName").value="";document.getElementById("cPhone").value="";document.getElementById("cCity").value="";document.getElementById("cAddress").value="";document.getElementById("cSize").value="";document.getElementById("cColor").value="";btn.innerText="Confirm Order ✅";btn.disabled=false;}).catch(()=>{alert("Order has been sent! Check your Sheet.");closeModal();});}
-function closeOpening(){ document.getElementById("openingPage").classList.add("hide"); setTimeout(()=>{ document.getElementById("openingPage").style.display="none"; },600); }
-setTimeout(()=>{ let op=document.getElementById("openingPage"); if(op && op.style.display!=="none"){ closeOpening(); } }, 6000);
+const MY_PASSWORD = "Aurelvo123"; const DELIVERY_CHARGE = 250;
+let allProducts=[], currentCat='all', currentMode='all', currentProduct=null, currentQty=1, currentReviewProduct="", selectedStars=5;
+function checkPassword(){let p=prompt("Enter Admin Password:"); if(p===MY_PASSWORD) window.open(SHEET_EDIT_URL,"_blank"); else if(p!==null) alert("Wrong Password!");}
+function goNav(type,btn){ if(btn){document.querySelectorAll('header nav a').forEach(a=>a.classList.remove('active')); btn.classList.add('active');} document.getElementById('searchInput').value=''; if(type==='home'){window.scrollTo({top:0,behavior:'smooth'}); return;} if(type==='categories'){document.querySelector('.cat-row').scrollIntoView({behavior:'smooth'}); return;} if(type==='best'){currentMode='best';} if(type==='all'){currentMode='all'; currentCat='all';} if(type==='about'){window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'}); return;} filterProducts(); document.getElementById('grid').scrollIntoView({behavior:'smooth'}); }
+function openCat(cat){ currentCat=cat.toLowerCase(); currentMode='all'; document.getElementById('shopTitle').innerText=cat; filterProducts(); document.getElementById('grid').scrollIntoView({behavior:'smooth'}); }
+function setCat(cat,btn){ currentCat=cat; currentMode='all'; document.querySelectorAll('#catBar button').forEach(b=>b.style.background='#111'); if(btn) btn.style.background='#d4af37'; filterProducts(); }
+function getReviews(n){ try{return JSON.parse(localStorage.getItem("reviews_"+n)||"[]")}catch(e){return[]} }
+function getAvgStars(n){ let r=getReviews(n); if(!r.length) return ""; let a=r.reduce((x,y)=>x+y.stars,0)/r.length; return "⭐ "+a.toFixed(1)+" ("+r.length+" Reviews)"; }
+function renderReviews(n){ let list=getReviews(n); let box=document.getElementById("dReviews"); document.getElementById("dAvg").innerText=getAvgStars(n)||"No reviews yet"; if(!list.length){box.innerHTML='<p style="color:#888;font-size:13px">No reviews yet.</p>'; return;} box.innerHTML='<h3>⭐ Customer Reviews</h3>'+list.map(r=>`<div style="background:#1a1a1a;padding:10px;border-radius:10px;margin-top:8px"><b>${r.name}</b> <span style="color:#d4af37">${"★".repeat(r.stars)}</span><p style="color:#aaa;font-size:13px">${r.text}</p></div>`).join(''); }
+function setStars(n){ selectedStars=n; document.querySelectorAll(".star-btn").forEach((b,i)=>{b.style.color=i<n?"#d4af37":"#555"; b.style.fontSize="26px"; b.style.background="none"; b.style.border="none"; b.style.cursor="pointer";}); }
+function submitReview(){ let name=document.getElementById("rName").value.trim(); let text=document.getElementById("rText").value.trim(); if(!name||!text){alert("Enter name and review"); return;} let list=getReviews(currentReviewProduct); list.unshift({name,text,stars:selectedStars}); localStorage.setItem("reviews_"+currentReviewProduct, JSON.stringify(list)); document.getElementById("rName").value=""; document.getElementById("rText").value=""; renderReviews(currentReviewProduct); alert("Review added!"); }
+function openProduct(name){ let p=allProducts.find(x=>x.name.toLowerCase()==name.toLowerCase()); if(!p) return; let price=parseInt(String(p.price||0).replace(/[^0-9]/g,''))||0; currentReviewProduct=p.name; currentProduct={name:p.name,price}; currentQty=1; document.getElementById("qtyDisplay").innerText="1"; selectedStars=5; setStars(5); document.getElementById("dImg").src=p.img||'https://via.placeholder.com/400x400?text=Aurelvo'; document.getElementById("dName").innerText=p.name; document.getElementById("dCat").innerText=(p.cat||'')+" • "+(p.sales||0)+" Sold"; document.getElementById("dDesc").innerText=p.desc||'Best Quality Product from Aurelvo Collection. Cash on Delivery Available All Pakistan.'; document.getElementById("dPrice").innerText="Rs "+price+" + Rs 250 Delivery"; document.getElementById("waLink").href="https://wa.me/923098890935?text="+encodeURIComponent("Hello! I want to order "+p.name+" - Rs "+price); renderReviews(p.name); document.getElementById("detailModal").style.display="flex"; startTimer(); }
+function closeDetail(){ document.getElementById("detailModal").style.display="none"; }
+function buyNowFromDetail(){ closeDetail(); orderNow(currentProduct.name, currentProduct.price, '', ''); }
+function isBest(p){ let v=(p.bestseller||"").toString().toLowerCase().trim(); return v==='yes'||v==='y'||v==='1'||v==='true'; }
+function cardHTML(p){ let price=parseInt(String(p.price||0).replace(/[^0-9]/g,''))||0; let old=parseInt(String(p.old||0).replace(/[^0-9]/g,''))||0; let off=old>price?Math.round(((old-price)/old)*100):0; let safe=(p.name||'').replace(/'/g,""); let stars=getAvgStars(p.name); return `<div class="card">${isBest(p)?'<span class="badge">BEST SELLER</span>':''}${off?`<span class="badge2">${off}% OFF</span>`:''}<img src="${p.img||'https://via.placeholder.com/300x300?text=Aurelvo'}" onclick="openProduct('${safe}')"><div class="card-body"><h3 onclick="openProduct('${safe}')">${p.name}</h3><div><span class="price">Rs ${price}</span>${old?`<span class="old">Rs ${old}</span>`:''}</div><p style="font-size:12px;color:#d4af37">${stars||'★ New'}</p><p style="font-size:12px;color:#888">${p.cat||''} • ${p.sales} Sold</p><button class="addbtn" onclick="openProduct('${safe}')">View Product →</button></div></div>`; }
+function filterProducts(){ let q=document.getElementById('searchInput').value.toLowerCase().trim(); let list=[...allProducts]; if(currentMode==='best') list=list.filter(p=>isBest(p)); let f=list.filter(p=>{ let mc=currentCat==='all'||(p.cat||'').toLowerCase().includes(currentCat); let ms=!q||(p.name||'').toLowerCase().includes(q)||(p.desc||'').toLowerCase().includes(q)||(p.cat||'').toLowerCase().includes(q); return mc&&ms; }); document.getElementById('homeGrid').innerHTML=allProducts.slice(0,4).map(cardHTML).join(''); document.getElementById('grid').innerHTML=f.length?f.map(cardHTML).join(''):'<p style="padding:15px;color:#888">No product found</p>'; let cats={}; allProducts.forEach(p=>{let c=(p.cat||'New').trim(); if(c) cats[c]=(cats[c]||0)+1;}); let catHtml=`<button onclick="setCat('all',this)" style="background:#d4af37;color:#000;border:none;padding:10px 18px;border-radius:20px;font-weight:800;cursor:pointer">All (${allProducts.length})</button>`; Object.keys(cats).forEach(c=>{ catHtml+=`<button onclick="setCat('${c.toLowerCase()}',this)" style="background:#111;color:#fff;border:1px solid #333;padding:10px 18px;border-radius:20px;font-weight:700;cursor:pointer;white-space:nowrap">${c} (${cats[c]})</button>`; }); document.getElementById('catBar').innerHTML=catHtml; document.getElementById('catRow').innerHTML=Object.keys(cats).map(c=>{ let img=allProducts.find(p=>p.cat===c)?.img||'https://via.placeholder.com/200x150?text='+c; return `<div class="cat-card" onclick="openCat('${c}')"><img src="${img}"><b>${c}</b></div>`; }).join(''); }
+function parseCSV(t){const rows=[];let row=[],cell='',q=false;for(let i=0;i<t.length;i++){const ch=t[i],nx=t[i+1];if(ch==='"'&&q&&nx==='"'){cell+='"';i++;}else if(ch==='"'){q=!q;}else if(ch===','&&!q){row.push(cell);cell='';}else if((ch==='\n'||ch==='\r')&&!q){if(ch==='\r'&&nx==='\n')i++;row.push(cell);cell='';if(row.some(v=>String(v).trim()))rows.push(row);row=[];}else cell+=ch;}row.push(cell);if(row.some(v=>String(v).trim()))rows.push(row);return rows;}
+async function loadSheet(){ try{ const res=await fetch(SHEET_CSV_URL+"&t="+Date.now()); const rows=parseCSV(await res.text()); const h=rows[0].map(x=>String(x||'').trim().toLowerCase()); let prods=rows.slice(1).map(v=>{let o={}; h.forEach((hh,i)=>o[hh]=String(v[i]||'').trim()); return o;}).filter(p=>p.name&&p.name.toLowerCase()!=='name'); prods.forEach(p=>p.sales=parseInt(p.sales||0)||0); prods.sort((a,b)=>b.sales-a.sales); allProducts=prods; filterProducts(); }catch(e){ document.getElementById('grid').innerHTML='<p style="color:red;padding:15px">Products not loading - Check Sheet</p>'; } }
+function orderNow(n,pr,sz,cl){ currentProduct={name:n,price:pr}; currentQty=1; document.getElementById("selectedProduct").innerText=n+" - Rs "+pr; document.getElementById("totalDisplay").innerText="Total: Rs "+(pr+DELIVERY_CHARGE)+" (incl Delivery Rs 250)"; document.getElementById("formBox").style.display="block"; document.getElementById("successBox").style.display="none"; document.getElementById("orderModal").style.display="flex"; }
+function changeQty(v){ currentQty+=v; if(currentQty<1)currentQty=1; if(currentQty>20)currentQty=20; document.getElementById("qtyDisplay").innerText=currentQty; }
+function closeModal(){ document.getElementById("orderModal").style.display="none"; }
+function confirmOrder(){ let name=document.getElementById("cName").value.trim(); let phone=document.getElementById("cPhone").value.trim(); let city=document.getElementById("cCity").value.trim(); let address=document.getElementById("cAddress").value.trim(); let payment=document.getElementById("cPayment").value; if(!name||!phone||!city||!address){alert("Please fill all fields"); return;} let btn=document.getElementById("confirmBtn"); btn.innerText="Sending..."; btn.disabled=true; let total=(currentProduct.price*currentQty)+DELIVERY_CHARGE; fetch(ORDER_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({name,phone,address,city,product:currentProduct.name,price:currentProduct.price,qty:currentQty,payment,delivery:DELIVERY_CHARGE,total})}).then(()=>{ document.getElementById("formBox").style.display="none"; document.getElementById("successBox").style.display="block"; document.getElementById("successQtyText").innerText="You ordered "+currentQty+" x "+currentProduct.name+" - Total Rs "+total; document.getElementById("showOrderId").innerText="ORD-"+Date.now(); btn.innerText="Confirm Order ✅"; btn.disabled=false; }); }
+let timerInt=null; function startTimer(){ let s=23*3600+59*60+42; clearInterval(timerInt); timerInt=setInterval(()=>{ s--; if(s<0) s=23*3600+59*60+59; let h=Math.floor(s/3600), m=Math.floor((s%3600)/60), sec=s%60; let el=document.getElementById("timerText"); if(el) el.innerText=String(h).padStart(2,'0')+" : "+String(m).padStart(2,'0')+" : "+String(sec).padStart(2,'0'); },1000); }
 loadSheet();
 </script>
 </body>
