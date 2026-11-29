@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AURELVO - Premium Branded Store</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
 body{background:#000;color:#fff}
@@ -63,29 +64,23 @@ footer b{color:#d4af37;font-size:16px}
 <body>
 <div class="topbar">🔥 FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY AVAILABLE ALL PAKISTAN</div>
 <header>
-<div class="logo"><img src="logo.png.jpeg" alt="AURELVO">AUREL<span>VO</span></div>
+<div class="logo"><img src="favicon.png" alt="AURELVO">AUREL<span>VO</span></div>
 <nav><a href="#" class="active" onclick="goNav('home',this)">HOME</a><a href="#" onclick="goNav('all',this)">SHOP</a><a href="#" onclick="goNav('categories',this)">CATEGORIES</a><a href="#" onclick="goNav('best',this)">BEST SELLERS</a><a href="#" onclick="goNav('about',this)">ABOUT</a></nav>
 <div class="search"><input id="searchInput" placeholder="Search watches, suits, perfume..." onkeydown="if(event.key==='Enter')filterProducts()"><button onclick="filterProducts()">Search</button></div>
 <button onclick="checkPassword()" style="background:#d4af37;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer;white-space:nowrap">+ Add</button>
 </header>
-
 <div class="hero">
 <div class="hero-text"><small>OUR NEW</small><h1>COSMETICS<br><i>COLLECTION</i></h1><p>Premium Quality Watches, Suits, Jewelry, Shoes & Perfume. Ab Pakistan ke har ghar me - Cash on Delivery.</p><button class="hero-btn" onclick="goNav('all')">Shop Now →</button><button class="hero-btn2" onclick="goNav('categories')">Shop by Category</button><p style="margin-top:16px;color:#d4af37">⭐ 4.9 Rated • 1000+ Happy Customers • 📍 Kanganpur</p></div>
 <div class="hero-img"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80"></div>
 </div>
-
 <div class="section"><h2>Shop by Category</h2><p>Apni pasand ki category select karo</p></div>
 <div class="cat-row" id="catRow"></div>
-
 <div class="section"><h2>🔥 Hot Selling</h2><p>Most Sold Products - Customers ki first choice</p></div>
 <div class="grid" id="homeGrid"></div>
-
 <div class="banner"><div><small style="letter-spacing:3px;font-weight:800">NEW COLLECTION</small><h2>SMART WATCH</h2><p>Up to 40% OFF - Limited Time Offer</p></div><button onclick="openCat('watches')">SHOP NOW →</button></div>
-
 <div class="section"><h2 id="shopTitle">Shop All Products</h2></div>
 <div style="max-width:1200px;margin:auto;padding:0 16px;display:flex;gap:8px;overflow-x:auto" id="catBar"></div>
 <div class="grid" id="grid"></div>
-
 <div class="section"><h2>Why Aurelvo?</h2></div>
 <div style="max-width:1200px;margin:auto;padding:0 16px 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px">
 <div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>🚚 Fast Delivery</b><p style="color:#888;font-size:13px;margin-top:6px">3 to 5 Days All Pakistan</p></div>
@@ -93,14 +88,10 @@ footer b{color:#d4af37;font-size:16px}
 <div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>✅ Best Quality</b><p style="color:#888;font-size:13px;margin-top:6px">100% Checked Products</p></div>
 <div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💬 WhatsApp Support</b><p style="color:#888;font-size:13px;margin-top:6px">03098890935 - 9AM to 9PM</p></div>
 </div>
-
 <a class="wa-float" href="https://wa.me/923098890935?text=Hello! I want to order from Aurelvo Collection.">💬</a>
 <footer><b>AURELVO COLLECTION</b><br>Kanganpur, Pakistan | WhatsApp: 03098890935 | Email: aurelvo.collections@gmail.com<br>JazzCash: 03098890935 • Easypaisa: 03289598403 • Cash on Delivery<br>© 2026 Aurelvo Collection - All Rights Reserved</footer>
-
 <div id="detailModal" class="modal"><div class="modalBox"><div class="detail-flex"><img id="dImg" src=""><div class="detail-info"><h2 id="dName"></h2><p id="dCat"></p><div id="dPrice" style="font-size:24px;color:#d4af37;font-weight:800"></div><p id="dAvg"></p><p id="dDesc"></p><div class="timer-box">⏰ OFFER ENDS IN<br><b id="timerText">23 : 59 : 42</b><p style="font-size:12px;color:#888">Hurry! Limited Stock Left</p></div><div class="stock-bar"><div class="stock-fill"></div></div><p style="font-size:13px;color:#ff6b6b">🔥 Only 7 left in stock - 23 people are viewing this</p><div class="qty"><b>Qty:</b><button onclick="changeQty(-1)">-</button><span id="qtyDisplay">1</span><button onclick="changeQty(1)">+</button></div><button onclick="buyNowFromDetail()" style="width:100%;background:#d4af37;color:#000;padding:14px;border:none;border-radius:10px;font-weight:900;font-size:16px;cursor:pointer;margin-top:6px">ADD TO CART - ORDER NOW 🛒</button><a id="waLink" href="#" target="_blank" style="display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:10px;font-weight:800;margin-top:8px">💬 Order on WhatsApp</a><button onclick="closeDetail()" style="width:100%;background:#222;color:#fff;padding:11px;border:none;border-radius:10px;margin-top:8px;cursor:pointer">Close</button><div id="dReviews" style="margin-top:16px"></div><div style="background:#1a1a1a;padding:12px;border-radius:10px;margin-top:10px"><b>Write a Review</b><div style="margin:8px 0"><button class="star-btn" onclick="setStars(1)">★</button><button class="star-btn" onclick="setStars(2)">★</button><button class="star-btn" onclick="setStars(3)">★</button><button class="star-btn" onclick="setStars(4)">★</button><button class="star-btn" onclick="setStars(5)">★</button></div><input id="rName" placeholder="Your Name" style="width:100%;padding:10px;background:#000;color:#fff;border:1px solid #333;border-radius:8px;margin-bottom:6px"><textarea id="rText" placeholder="Review..." rows="2" style="width:100%;padding:10px;background:#000;color:#fff;border:1px solid #333;border-radius:8px"></textarea><button onclick="submitReview()" style="width:100%;background:#d4af37;color:#000;padding:11px;border:none;border-radius:8px;font-weight:800;margin-top:6px;cursor:pointer">Submit Review</button></div></div></div></div></div>
-
 <div id="orderModal" class="modal"><div class="orderBox"><div id="formBox"><h2 style="text-align:center">Place Your Order</h2><p id="selectedProduct" style="text-align:center;color:#777;font-size:13px"></p><p id="totalDisplay" style="font-weight:800;margin:10px 0"></p><input id="cSize" placeholder="Size" style="display:none"><input id="cColor" placeholder="Color" style="display:none"><input id="cName" placeholder="Your Name *"><input id="cPhone" placeholder="Mobile *"><input id="cCity" placeholder="City *"><textarea id="cAddress" placeholder="Complete Address *" rows="2"></textarea><select id="cPayment"><option value="COD">Cash on Delivery</option><option value="JazzCash">JazzCash</option><option value="Easypaisa">Easypaisa</option></select><button id="confirmBtn" onclick="confirmOrder()">Confirm Order ✅</button><button onclick="closeModal()" style="background:#eee;color:#000">Cancel</button></div><div id="successBox" style="display:none;text-align:center;padding:15px"><h2 style="color:green">✅ Order Received!</h2><p id="successQtyText"></p><p>Order ID: <span id="showOrderId"></span></p><button onclick="closeModal()">Continue Shopping</button></div></div></div>
-
 <script>
 const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1469332574&single=true&output=csv";
 const SHEET_EDIT_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pubhtml";
