@@ -10,7 +10,8 @@ body{background:#000;color:#fff}
 a{color:#fff;text-decoration:none}
 .topbar{background:#d4af37;color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px;letter-spacing:1px}
 header{position:sticky;top:0;z-index:100;background:#000;border-bottom:1px solid #222;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.logo{font-size:26px;font-weight:900;letter-spacing:3px;white-space:nowrap;flex-shrink:0}.logo span{color:#d4af37}
+.logo{font-size:26px;font-weight:900;letter-spacing:3px;white-space:nowrap;flex-shrink:0;display:flex;align-items:center;gap:8px}.logo span{color:#d4af37}
+.logo img{width:40px;height:40px;object-fit:cover;border-radius:50%;border:2px solid #d4af37}
 header nav{display:flex;gap:16px;font-size:13px;font-weight:700;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 header nav a{color:#ccc} header nav a.active{color:#d4af37}
 .search{flex:1;max-width:380px;display:flex;background:#111;border:1px solid #222;border-radius:25px;overflow:hidden;min-width:150px}
@@ -62,7 +63,7 @@ footer b{color:#d4af37;font-size:16px}
 <body>
 <div class="topbar">🔥 FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY AVAILABLE ALL PAKISTAN</div>
 <header>
-<div class="logo">AUREL<span>VO</span></div>
+<div class="logo"><img src="logo.png.jpeg" alt="AURELVO">AUREL<span>VO</span></div>
 <nav><a href="#" class="active" onclick="goNav('home',this)">HOME</a><a href="#" onclick="goNav('all',this)">SHOP</a><a href="#" onclick="goNav('categories',this)">CATEGORIES</a><a href="#" onclick="goNav('best',this)">BEST SELLERS</a><a href="#" onclick="goNav('about',this)">ABOUT</a></nav>
 <div class="search"><input id="searchInput" placeholder="Search watches, suits, perfume..." onkeydown="if(event.key==='Enter')filterProducts()"><button onclick="filterProducts()">Search</button></div>
 <button onclick="checkPassword()" style="background:#d4af37;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer;white-space:nowrap">+ Add</button>
