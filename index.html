@@ -17,7 +17,7 @@ header nav a{color:#ccc} header nav a.active{color:#d4af37}
 .search{flex:1;max-width:380px;display:flex;background:#111;border:1px solid #222;border-radius:25px;overflow:hidden;min-width:150px}
 .search input{flex:1;background:transparent;border:none;padding:11px 14px;color:#fff;outline:none;min-width:0}
 .search button{background:#d4af37;border:none;padding:0 16px;font-weight:800;cursor:pointer;white-space:nowrap}
-.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,#000 30%,#0a1a2e 70%,#1a2a00);padding:50px 18px;display:flex;align-items:center;gap:20px;max-width:1200px;margin:18px auto;border-radius:20px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,#000 30%,#0a1a2e 70%,#1a2a00);padding:50px 18px;display:flex;align-items:center;justify-content:center;text-align:center;gap:20px;max-width:1200px;margin:18px auto;border-radius:20px}
 .hero-text{flex:1}.hero-text small{color:#d4af37;letter-spacing:3px;font-weight:800}.hero-text h1{font-size:52px;line-height:1;margin:10px 0}.hero-text h1 i{font-family:serif;font-weight:400;color:#d4af37}
 .hero-text p{color:#aaa;margin:10px 0 20px}
 .hero-btn{background:#d4af37;color:#000;padding:14px 28px;border-radius:25px;font-weight:900;border:none;font-size:16px;cursor:pointer}
@@ -63,7 +63,6 @@ footer b{color:#d4af37;font-size:16px}
 #dThumbs{display:flex !important;gap:8px !important;padding:10px !important;flex-wrap:nowrap !important;overflow-x:auto}
 .thumb.active{border-color:#d4af37}
 @media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.hero{flex-direction:column;text-align:center;padding:30px 16px}.hero-text h1{font-size:36px}.cat-row{grid-template-columns:repeat(3,1fr) !important;gap:10px;padding:10px}.cat-card{padding:10px 5px}.cat-card img{width:68px;height:68px}.grid{grid-template-columns:repeat(2,1fr) !important;gap:10px}.card img{height:150px}.detail-flex img{min-width:100%;max-height:300px}.logo{font-size:20px!important;letter-spacing:1px} header nav{order:2;width:100%;justify-content:flex-start;padding-bottom:2px}}
-/* Amazon jaisi Gallery */
 #dImg{width:100% !important;max-height:330px !important;object-fit:contain !important;background:#fff !important;padding:10px !important;display:block !important}
 #dThumbs{display:flex !important;gap:8px !important;justify-content:center !important;align-items:center !important;padding:10px 0 !important;flex-wrap:nowrap !important;overflow-x:auto !important;background:#fff !important}
 .thumb{width:58px !important;height:58px !important;min-width:58px !important;object-fit:contain !important;background:#fff !important;padding:4px !important;border-radius:8px !important;border:1px solid #ddd !important;cursor:pointer !important}
@@ -79,8 +78,7 @@ footer b{color:#d4af37;font-size:16px}
 <button onclick="checkPassword()" style="background:#d4af37;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer;white-space:nowrap">+ Add</button>
 </header>
 <div class="hero">
-<div class="hero-text"><small>OUR NEW</small><h1>COSMETICS<br><i>COLLECTION</i></h1><p>Premium Quality Watches, Suits, Jewelry, Shoes & Perfume. Ab Pakistan ke har ghar me - Cash on Delivery.</p><button class="hero-btn" onclick="goNav('all')">Shop Now →</button><button class="hero-btn2" onclick="goNav('categories')">Shop by Category</button><p style="margin-top:16px;color:#d4af37">⭐ 4.9 Rated • 1000+ Happy Customers • 📍 Kanganpur</p></div>
-<div class="hero-img"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80"></div>
+<div class="hero-text"><small>OUR NEW</small><h1>AURELVO<br><i>COLLECTION</i></h1><p>Premium Quality Watches, Suits, Jewelry, Shoes & Perfume. Ab Pakistan ke har ghar me - Cash on Delivery.</p><button class="hero-btn" onclick="goNav('all')">Shop Now →</button><button class="hero-btn2" onclick="goNav('categories')">Shop by Category</button><p style="margin-top:16px;color:#d4af37">⭐ 4.9 Rated • 1000+ Happy Customers • 📍 Kanganpur</p></div>
 </div>
 <div class="section" id="catSection"><h2>Shop by Category</h2><p>Apni pasand ki category select karo</p></div>
 <div class="cat-row" id="catRow"></div>
