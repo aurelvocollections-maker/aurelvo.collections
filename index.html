@@ -22,7 +22,6 @@ header nav a{color:#ccc} header nav a.active{color:#d4af37}
 .hero-text p{color:#aaa;margin:10px 0 20px}
 .hero-btn{background:#d4af37;color:#000;padding:14px 28px;border-radius:25px;font-weight:900;border:none;font-size:16px;cursor:pointer}
 .hero-btn2{background:transparent;color:#fff;border:1px solid #fff;padding:13px 22px;border-radius:25px;font-weight:700;margin-left:8px;cursor:pointer}
-/* SLIDER - Video jaisa */
 .slider{position:relative;max-width:1200px;margin:18px auto;border-radius:20px;overflow:hidden;height:360px;background:#111}
 .slide{position:absolute;inset:0;display:none;align-items:center;gap:20px;padding:30px 30px}
 .slide.active{display:flex;animation:fade .6s}
@@ -93,8 +92,6 @@ footer b{color:#d4af37;font-size:16px}
 <div class="search"><input id="searchInput" placeholder="Search watche, suits, perfume..." onkeydown="if(event.key==='Enter')filterProducts()"><button onclick="filterProducts()">Search</button></div>
 <button onclick="checkPassword()" style="background:#d4af37;border:none;padding:10px 16px;border-radius:20px;font-weight:800;cursor:pointer;white-space:nowrap">+ Add</button>
 </header>
-
-<!-- SLIDER START - Video jaisa -->
 <div class="slider" id="mainSlider">
 <div class="slide active" style="background:linear-gradient(100deg,#1a0f00 30%,#3a1a00 70%)">
 <div class="slide-text"><small>TRAVEL IN STYLE</small><h2>DUFFLE<br><i>BAGS</i></h2><p>Spacious, Stylish, Made For You. Premium Quality Bags.</p><button class="slide-btn" onclick="openCat('bag')">Shop Bags →</button></div>
@@ -120,22 +117,16 @@ footer b{color:#d4af37;font-size:16px}
 <button class="next" onclick="plusSlide(1)">❯</button>
 <div class="dots"><button class="dot active" onclick="currentSlide(0)"></button><button class="dot" onclick="currentSlide(1)"></button><button class="dot" onclick="currentSlide(2)"></button><button class="dot" onclick="currentSlide(3)"></button><button class="dot" onclick="currentSlide(4)"></button></div>
 </div>
-<!-- SLIDER END -->
-
 <div class="section" id="catSection"><h2>Shop by Category</h2><p>Apni pasand ki category select karo</p></div>
 <div class="cat-row" id="catRow"></div>
-
-<div class="section"><h2>👜 Bags Collection</h2><p>Best Bags - Duffle, Shoulder & Hand Bags</p></div>
-<div class="grid" id="bagsGrid"></div>
-
-<div class="section"><h2>👟 Shoes Collection</h2><p>Trendy Shoes - Sneakers & Casual</p></div>
-<div class="grid" id="shoesGrid"></div>
-
-<div class="section"><h2>🧴 Water Bottle Collection</h2><p>Thermos & Bottles - Hot & Cold</p></div>
-<div class="grid" id="bottleGrid"></div>
-
 <div class="section" id="bestSection"><h2>🔥 Hot Selling</h2><p>Most Sold Products - Customers ki first choice</p></div>
 <div class="grid" id="homeGrid"></div>
+<div class="section"><h2>👜 Bags Collection</h2><p>Best Bags - Duffle, Shoulder & Hand Bags</p></div>
+<div class="grid" id="bagsGrid"></div>
+<div class="section"><h2>👟 Shoes Collection</h2><p>Trendy Shoes - Sneakers & Casual</p></div>
+<div class="grid" id="shoesGrid"></div>
+<div class="section"><h2>🧴 Water Bottle Collection</h2><p>Thermos & Bottles - Hot & Cold</p></div>
+<div class="grid" id="bottleGrid"></div>
 <div class="banner"><div><small style="letter-spacing:3px;font-weight:800">NEW COLLECTION</small><h2>SMART WATCH</h2><p>Up to 40% OFF - Limited Time Offer</p></div><button onclick="openCat('watch')">SHOP NOW →</button></div>
 <div class="section"><h2 id="shopTitle">Shop All Products</h2></div>
 <div style="max-width:1200px;margin:auto;padding:0 16px;display:flex;gap:8px;overflow-x:auto" id="catBar"></div>
@@ -157,7 +148,6 @@ const SHEET_EDIT_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTC
 const ORDER_URL = "https://script.google.com/macros/s/AKfycbxeFVQWRD-uNZ9ioLa_HnFodJk3ZazpR5ShKPKl7u2afb-XVNUKwnYsOIaEiLLlkaAH/exec";
 const MY_PASSWORD = "Aurelvo123"; const DELIVERY_CHARGE = 250;
 let allProducts=[], currentCat='all', currentMode='all', currentProduct=null, currentQty=1, currentReviewProduct="", selectedStars=5;
-// SLIDER LOGIC
 let slideIdx=0, slideTimer=null;
 function showSlide(n){ let slides=document.querySelectorAll('.slide'); let dots=document.querySelectorAll('.dot'); if(!slides.length) return; slideIdx=(n+slides.length)%slides.length; slides.forEach((s,i)=>s.classList.toggle('active',i===slideIdx)); dots.forEach((d,i)=>d.classList.toggle('active',i===slideIdx)); }
 function plusSlide(n){ showSlide(slideIdx+n); resetSlider(); }
@@ -204,7 +194,6 @@ function getCatEmoji(cat){
   return '🛍️';
 }
 function filterProducts(){ let q=document.getElementById('searchInput').value.toLowerCase().trim(); let list=[...allProducts]; if(currentMode==='best') list=list.filter(p=>isBest(p)); let f=list.filter(p=>{ let mc=currentCat==='all'||normalizeCat(p.cat)===currentCat||normalizeCat(p.cat).includes(currentCat)||currentCat.includes(normalizeCat(p.cat)); let ms=!q||(p.name||'').toLowerCase().includes(q)||(p.desc||'').toLowerCase().includes(q)||(p.cat||'').toLowerCase().includes(q); return mc&&ms; }); let bestList=allProducts.filter(p=>isBest(p)); let homeList=bestList.length?bestList:allProducts.slice(0,4); document.getElementById('homeGrid').innerHTML=homeList.slice(0,4).map(cardHTML).join('');
-// Tarteeb wise sections - Bags, Shoes, Bottle alag alag
 let bags=allProducts.filter(p=>{let c=(p.cat||'').toLowerCase(); return c.includes('bag')||c.includes('handbag')||c.includes('duffle')||c.includes('shoulder');});
 let shoes=allProducts.filter(p=>{let c=(p.cat||'').toLowerCase(); return c.includes('shoe')||c.includes('sneaker')||c.includes('sandal');});
 let bottles=allProducts.filter(p=>{let c=(p.cat||'').toLowerCase(); return c.includes('bottle')||c.includes('thermos')||c.includes('water');});
