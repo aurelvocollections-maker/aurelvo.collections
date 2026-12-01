@@ -17,11 +17,6 @@ header nav a{color:#ccc} header nav a.active{color:#d4af37}
 .search{flex:1;max-width:380px;display:flex;background:#111;border:1px solid #222;border-radius:25px;overflow:hidden;min-width:150px}
 .search input{flex:1;background:transparent;border:none;padding:11px 14px;color:#fff;outline:none;min-width:0}
 .search button{background:#d4af37;border:none;padding:0 16px;font-weight:800;cursor:pointer;white-space:nowrap}
-.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,#000 30%,#0a1a2e 70%,#1a2a00);padding:50px 18px;display:flex;align-items:center;justify-content:center;text-align:center;gap:20px;max-width:1200px;margin:18px auto;border-radius:20px}
-.hero-text{flex:1}.hero-text small{color:#d4af37;letter-spacing:3px;font-weight:800}.hero-text h1{font-size:52px;line-height:1;margin:10px 0}.hero-text h1 i{font-family:serif;font-weight:400;color:#d4af37}
-.hero-text p{color:#aaa;margin:10px 0 20px}
-.hero-btn{background:#d4af37;color:#000;padding:14px 28px;border-radius:25px;font-weight:900;border:none;font-size:16px;cursor:pointer}
-.hero-btn2{background:transparent;color:#fff;border:1px solid #fff;padding:13px 22px;border-radius:25px;font-weight:700;margin-left:8px;cursor:pointer}
 .slider{position:relative;max-width:1200px;margin:18px auto;border-radius:20px;overflow:hidden;height:360px;background:#111}
 .slide{position:absolute;inset:0;display:none;align-items:center;gap:20px;padding:30px 30px}
 .slide.active{display:flex;animation:fade .6s}
@@ -31,7 +26,6 @@ header nav a{color:#ccc} header nav a.active{color:#d4af37}
 .slide-text p{color:#ddd;margin:10px 0 18px;font-size:15px}
 .slide-img{flex:1;text-align:center;z-index:2}.slide-img img{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .slide-btn{background:#d4af37;color:#000;padding:13px 26px;border-radius:25px;font-weight:900;border:none;font-size:15px;cursor:pointer}
-.slide-btn2{background:transparent;color:#fff;border:1px solid #fff;padding:12px 20px;border-radius:25px;font-weight:700;margin-left:8px;cursor:pointer}
 .prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;z-index:5}
 .prev{left:12px}.next{right:12px}
 .dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:5}
@@ -75,8 +69,7 @@ footer b{color:#d4af37;font-size:16px}
 .thumb.active{border-color:#d4af37}
 #dImg{object-fit:contain !important;background:#fff !important;max-height:340px !important}
 #dThumbs{display:flex !important;gap:8px !important;padding:10px !important;flex-wrap:nowrap !important;overflow-x:auto}
-.thumb.active{border-color:#d4af37}
-@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.hero{flex-direction:column;text-align:center;padding:30px 16px}.hero-text h1{font-size:36px}.cat-row{grid-template-columns:repeat(3,1fr) !important;gap:10px;padding:10px}.cat-card{padding:10px 5px}.cat-card img{width:68px;height:68px}.grid{grid-template-columns:repeat(2,1fr) !important;gap:10px}.card img{height:150px}.detail-flex img{min-width:100%;max-height:300px}.logo{font-size:20px!important;letter-spacing:1px} header nav{order:2;width:100%;justify-content:flex-start;padding-bottom:2px}
+@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.cat-row{grid-template-columns:repeat(3,1fr) !important;gap:10px;padding:10px}.cat-card{padding:10px 5px}.cat-card img{width:68px;height:68px}.grid{grid-template-columns:repeat(2,1fr) !important;gap:10px}.card img{height:150px}.detail-flex img{min-width:100%;max-height:300px}.logo{font-size:20px!important;letter-spacing:1px} header nav{order:2;width:100%;justify-content:flex-start;padding-bottom:2px}
 .slider{height:auto}.slide{flex-direction:column;text-align:center;padding:22px 16px 44px}.slide-text h2{font-size:32px}.slide-img img{height:200px}}
 #dImg{width:100% !important;max-height:330px !important;object-fit:contain !important;background:#fff !important;padding:10px !important;display:block !important}
 #dThumbs{display:flex !important;gap:8px !important;justify-content:center !important;align-items:center !important;padding:10px 0 !important;flex-wrap:nowrap !important;overflow-x:auto !important;background:#fff !important}
@@ -105,9 +98,9 @@ footer b{color:#d4af37;font-size:16px}
 <div class="slide-text"><small>STEP IN STYLE</small><h2>SHOES<br><i>COLLECTION</i></h2><p>Comfortable & Trendy Shoes - Sneakers, Loafers & More.</p><button class="slide-btn" onclick="openCat('shoe')">Shop Shoes →</button></div>
 <div class="slide-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"></div>
 </div>
-<div class="slide" style="background:linear-gradient(100deg,#001a2e 30%,#003a5e 70%)">
-<div class="slide-text"><small>STAY HYDRATED</small><h2>WATER<br><i>BOTTLE</i></h2><p>Premium Steel Thermos - Hot & Cold, 24 Hours Fresh. Best Quality.</p><button class="slide-btn" onclick="openCat('bottle')">Shop Bottles →</button></div>
-<div class="slide-img"><img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80" style="object-fit:contain;background:#fff"></div>
+<div class="slide" style="background:linear-gradient(100deg,#2e001a 30%,#ff5e9e 70%)">
+<div class="slide-text"><small>SMART THERMOS</small><h2>AURELVO<br><i>BOTTLE</i></h2><p>Pink Smart Bottle - Temperature Display, Hot & Cold 24 Hours. Apni Branding Wali Bottle.</p><button class="slide-btn" onclick="openCat('bottle')">Shop Bottles →</button></div>
+<div class="slide-img"><img src="bottle.jpg" style="object-fit:contain;background:#fff" onerror="this.src='https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80'"></div>
 </div>
 <div class="slide" style="background:linear-gradient(100deg,#1a0000 30%,#3a0a0a 70%)">
 <div class="slide-text"><small>HEADING</small><h2>SHOULDER<br><i>BAGS</i></h2><p>Style That Completes You. Premium Shoulder Bags.</p><button class="slide-btn" onclick="openCat('bag')">Shop Now →</button></div>
