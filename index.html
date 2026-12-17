@@ -69,7 +69,6 @@ footer{background:#0a0a0a;padding:30px 15px;color:#777;font-size:13px;line-heigh
 <div class="dots"><button class="dot active" onclick="currentSlide(0)"></button><button class="dot" onclick="currentSlide(1)"></button><button class="dot" onclick="currentSlide(2)"></button><button class="dot" onclick="currentSlide(3)"></button><button class="dot" onclick="currentSlide(4)"></button></div></div>
 
 <div id="loading" style="text-align:center;padding:30px;color:#d4af37;font-weight:800;font-size:18px">⏳ Loading Products...</div>
-
 <div class="section" id="catSection"><h2>Shop by Category</h2><p>Apni pasand ki category select karo</p></div><div class="cat-row" id="catRow"></div>
 <div class="section" id="bestSection"><h2>🔥 Hot Selling</h2><p>Most Sold Products</p></div><div class="grid" id="homeGrid"></div>
 <div class="section"><h2>👜 Bags Collection</h2></div><div class="grid" id="bagsGrid"></div>
@@ -115,7 +114,7 @@ footer{background:#0a0a0a;padding:30px 15px;color:#777;font-size:13px;line-heigh
 <script>
 const SHEET_CSV_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1469332574&single=true&output=csv";
 const SHEET_EDIT_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pubhtml";
-const ORDER_URL="https://script.google.com/macros/s/AKfycbxeFVQWRD-uNZ9ioLa_HnFodJk3ZazpR5ShKPKl7u2afb-XVNUKwnYsOIaEiLLlkaAH/exec";
+const ORDER_URL="https://script.google.com/macros/s/AKfycbwfgBIuSyYMcCFoNlOPlvhzguQHtDdPxP1Wd-dyNWvrRXG-pEAqJoDrbqT9iXpLpqjT/exec";
 let allProducts=[],currentCat='all',currentMode='all',currentProduct=null,currentQty=1,slideIdx=0,slideTimer,timerInt,logoClicks=0;
 function adminClick(){logoClicks++;if(logoClicks>=5){logoClicks=0;window.open(SHEET_EDIT_URL,"_blank");}setTimeout(()=>logoClicks=0,3000);}
 window.onscroll=()=>document.getElementById('topBtn').style.display=scrollY>500?'block':'none';
