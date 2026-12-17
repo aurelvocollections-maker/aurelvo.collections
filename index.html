@@ -4,74 +4,66 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AURELVO - Premium Branded Store</title>
+<meta name="description" content="Aurelvo Collection - Premium Bags, Shoes & Bottles. Cash on Delivery All Pakistan.">
 <link rel="icon" type="image/png" href="favicon.png?v=2">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
-body{background:#000;color:#fff}
-a{color:#fff;text-decoration:none}
-.topbar{background:#d4af37;color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px;letter-spacing:1px}
+body{background:#000;color:#fff}a{color:#fff;text-decoration:none}
+.topbar{background:#d4af37;color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px}
 header{position:sticky;top:0;z-index:100;background:#000;border-bottom:1px solid #222;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.logo{font-size:26px;font-weight:900;letter-spacing:3px;white-space:nowrap;cursor:pointer}.logo span{color:#d4af37}
+.logo{font-size:26px;font-weight:900;letter-spacing:3px;cursor:pointer}.logo span{color:#d4af37}
 header nav{display:flex;gap:16px;font-size:13px;font-weight:700;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-header nav a{color:#ccc} header nav a.active{color:#d4af37}
+header nav a{color:#ccc}header nav a.active{color:#d4af37}
 .search{flex:1;max-width:380px;display:flex;background:#111;border:1px solid #222;border-radius:25px;overflow:hidden;min-width:150px}
-.search input{flex:1;background:transparent;border:none;padding:11px 14px;color:#fff;outline:none;min-width:0}
+.search input{flex:1;background:transparent;border:none;padding:11px 14px;color:#fff;outline:none}
 .search button{background:#d4af37;border:none;padding:0 16px;font-weight:800;cursor:pointer}
 .slider{position:relative;max-width:1200px;margin:18px auto;border-radius:20px;overflow:hidden;height:360px;background:#111}
 .slide{position:absolute;inset:0;display:none;align-items:center;gap:20px;padding:30px}
-.slide.active{display:flex;animation:fade .6s}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-.slide-text{flex:1;z-index:2}.slide-text small{color:#d4af37;letter-spacing:3px;font-weight:800}
-.slide-text h2{font-size:48px;line-height:1;margin:10px 0}.slide-text h2 i{font-family:serif;color:#d4af37}
-.slide-text p{color:#ddd;margin:10px 0 18px}
-.slide-img{flex:1;text-align:center}.slide-img img{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:18px}
+.slide.active{display:flex}.slide-text{flex:1}.slide-text small{color:#d4af37;letter-spacing:3px;font-weight:800}
+.slide-text h2{font-size:48px;line-height:1;margin:10px 0}.slide-text h2 i{color:#d4af37;font-family:serif}
+.slide-text p{color:#ddd;margin:10px 0 18px}.slide-img{flex:1;text-align:center}
+.slide-img img{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:18px}
 .slide-btn{background:#d4af37;color:#000;padding:13px 26px;border-radius:25px;font-weight:900;border:none;cursor:pointer}
-.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer;z-index:5}
+.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);color:#fff;border:none;width:42px;height:42px;border-radius:50%;cursor:pointer;z-index:5}
 .prev{left:12px}.next{right:12px}
-.dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:5}
+.dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
 .dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.5);border:none;cursor:pointer}
 .dot.active{background:#d4af37;width:26px;border-radius:10px}
-.section{max-width:1200px;margin:auto;padding:24px 16px 6px}
-.section p{color:#888;font-size:13px;margin-top:4px}
+.section{max-width:1200px;margin:auto;padding:24px 16px 6px}.section p{color:#888;font-size:13px}
 .cat-row{display:flex;overflow-x:auto;gap:12px;padding:12px 16px;max-width:1200px;margin:auto;scrollbar-width:none}
-.cat-row::-webkit-scrollbar{display:none}
-.cat-card{background:linear-gradient(180deg,#1a1a1a,#0a0a0a);border:1px solid #2a2a2a;border-radius:18px;text-align:center;cursor:pointer;padding:14px 8px;min-width:130px;flex:0 0 auto}
+.cat-card{background:#111;border:1px solid #2a2a2a;border-radius:18px;text-align:center;cursor:pointer;padding:14px 8px;min-width:130px}
 .cat-card img{width:95px;height:95px;object-fit:cover;border-radius:50%;border:3px solid #d4af37;display:block;margin:auto}
-.cat-card b{display:block;margin-top:10px;font-size:14px}
-.cat-card span{font-size:12px;color:#d4af37;font-weight:700}
-.cat-card small{display:block;font-size:11px;color:#888}
+.cat-card b{display:block;margin-top:10px}.cat-card span{color:#d4af37;font-size:12px;font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:14px 16px;max-width:1200px;margin:auto}
 .card{background:#111;border:1px solid #222;border-radius:16px;overflow:hidden;position:relative}
 .card img{width:100%;height:220px;object-fit:cover;cursor:pointer}
-.card-body{padding:12px}.card-body h3{font-size:15px;min-height:38px;cursor:pointer}
-.price{color:#d4af37;font-weight:800;font-size:17px}.old{color:#777;text-decoration:line-through;font-size:13px}
+.card-body{padding:12px}.price{color:#d4af37;font-weight:800}.old{color:#777;text-decoration:line-through;font-size:13px}
 .badge{position:absolute;top:10px;left:10px;background:#ff3b30;color:#fff;font-size:11px;padding:5px 10px;border-radius:20px;font-weight:800}
 .badge2{position:absolute;top:10px;right:10px;background:#d4af37;color:#000;font-size:11px;padding:5px 10px;border-radius:20px;font-weight:800}
-.addbtn{width:100%;background:#fff;color:#000;border:none;padding:10px;border-radius:10px;font-weight:800;margin-top:10px;cursor:pointer}
-.timer-box{background:#111;border:1px solid #d4af37;border-radius:12px;padding:12px;margin:12px 0;text-align:center}
-.timer-box b{color:#d4af37;font-size:20px}
-.stock-bar{height:8px;background:#222;border-radius:10px;overflow:hidden;margin:8px 0}.stock-fill{height:100%;background:#ff3b30;width:70%}
-.wa-float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:999;text-decoration:none}
-#topBtn{position:fixed;bottom:86px;right:24px;background:#d4af37;color:#000;width:44px;height:44px;border-radius:50%;border:none;font-size:20px;font-weight:900;cursor:pointer;z-index:999;display:none}
-footer{background:#0a0a0a;text-align:center;padding:30px 15px;color:#777;font-size:13px;line-height:1.8;border-top:1px solid #222}
+.addbtn{width:100%;background:#fff;border:none;padding:10px;border-radius:10px;font-weight:800;margin-top:10px;cursor:pointer}
+.wa-float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:999}
+#topBtn{position:fixed;bottom:86px;right:24px;background:#d4af37;width:44px;height:44px;border-radius:50%;border:none;font-weight:900;cursor:pointer;display:none;z-index:999}
+footer{background:#0a0a0a;padding:30px 15px;color:#777;font-size:13px;line-height:1.8;border-top:1px solid #222}
 footer b{color:#d4af37}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:1000;display:none;align-items:center;justify-content:center;padding:12px}
-.modalBox{background:#111;width:100%;max-width:880px;border-radius:18px;overflow:hidden;max-height:92vh;overflow-y:auto;border:1px solid #333}
+.modalBox{background:#111;width:100%;max-width:880px;border-radius:18px;max-height:92vh;overflow-y:auto}
 .detail-flex{display:flex;flex-wrap:wrap}.detail-info{flex:1;min-width:300px;padding:22px}
-.detail-info p{color:#aaa;line-height:1.6;margin:10px 0;font-size:14px}
-.qty{display:flex;align-items:center;gap:12px;margin:12px 0}.qty button{width:36px;height:36px;background:#fff;border:none;border-radius:8px;font-weight:900;cursor:pointer}
+.detail-info p{color:#aaa;margin:10px 0}
+.qty{display:flex;gap:12px;align-items:center}.qty button{width:36px;height:36px;border:none;border-radius:8px;font-weight:900;cursor:pointer}
 .orderBox{background:#fff;color:#000;width:100%;max-width:340px;border-radius:14px;padding:16px}
 .orderBox input,.orderBox select,.orderBox textarea{width:100%;padding:10px;margin:5px 0;border:1px solid #ddd;border-radius:8px}
 .orderBox button{width:100%;background:#000;color:#d4af37;padding:12px;border:none;border-radius:9px;font-weight:800;margin-top:8px;cursor:pointer}
-#dImg{width:100%;max-height:330px;object-fit:contain;background:#fff;padding:10px;display:block}
-#dThumbs{display:flex;gap:8px;justify-content:center;padding:10px;overflow-x:auto;background:#fff}
-.thumb{width:58px;height:58px;min-width:58px;object-fit:contain;background:#fff;padding:4px;border-radius:8px;border:1px solid #ddd;cursor:pointer}
+#dImg{width:100%;max-height:330px;object-fit:contain;background:#fff;padding:10px}
+#dThumbs{display:flex;gap:8px;justify-content:center;padding:10px;background:#fff;overflow-x:auto}
+.thumb{width:58px;height:58px;object-fit:contain;border:1px solid #ddd;border-radius:8px;cursor:pointer}
 .thumb.active{border:2px solid #d4af37}
-@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card img{height:150px}.logo{font-size:20px}header nav{order:2;width:100%}.slider{height:auto}.slide{flex-direction:column;text-align:center;padding:22px 16px 44px}.slide-text h2{font-size:32px}.slide-img img{height:200px}}
+.timer-box{border:1px solid #d4af37;border-radius:12px;padding:12px;text-align:center;margin:12px 0}
+.stock-bar{height:8px;background:#222;border-radius:10px;overflow:hidden}.stock-fill{height:100%;background:#ff3b30;width:70%}
+@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.grid{grid-template-columns:repeat(2,1fr)}.card img{height:150px}.logo{font-size:20px}header nav{order:2;width:100%}.slider{height:auto}.slide{flex-direction:column;text-align:center;padding:22px 16px 44px}.slide-text h2{font-size:32px}.slide-img img{height:200px}}
 </style>
 </head>
 <body>
-<div class="topbar">🔥 FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY AVAILABLE ALL PAKISTAN</div>
+<div class="topbar">🔥 FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY ALL PAKISTAN</div>
 <header>
 <div class="logo" onclick="adminClick()">AUREL<span>VO</span></div>
 <nav><a href="#" class="active" onclick="goNav('home',this)">HOME</a><a href="#" onclick="goNav('all',this)">SHOP</a><a href="#" onclick="goNav('categories',this)">CATEGORIES</a><a href="#" onclick="goNav('best',this)">BEST SELLERS</a><a href="#" onclick="goNav('about',this)">ABOUT</a></nav>
@@ -80,9 +72,9 @@ footer b{color:#d4af37}
 
 <div class="slider">
 <div class="slide active" style="background:linear-gradient(100deg,#1a0f00,#3a1a00)"><div class="slide-text"><small>TRAVEL IN STYLE</small><h2>DUFFLE<br><i>BAGS</i></h2><p>Spacious, Stylish, Made For You.</p><button class="slide-btn" onclick="openCat('bag')">Shop Bags →</button></div><div class="slide-img"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80"></div></div>
-<div class="slide" style="background:linear-gradient(100deg,#000,#0a1a2e)"><div class="slide-text"><small>OUR NEW</small><h2>AURELVO<br><i>COLLECTION</i></h2><p>Premium Bags, Shoes & Bottles. COD All Pakistan.</p><button class="slide-btn" onclick="goNav('all')">Shop Now →</button></div><div class="slide-img"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80"></div></div>
+<div class="slide" style="background:linear-gradient(100deg,#000,#0a1a2e)"><div class="slide-text"><small>OUR NEW</small><h2>AURELVO<br><i>COLLECTION</i></h2><p>Premium Bags, Shoes & Bottles.</p><button class="slide-btn" onclick="goNav('all')">Shop Now →</button></div><div class="slide-img"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80"></div></div>
 <div class="slide" style="background:linear-gradient(100deg,#0a0a0a,#1a2a00)"><div class="slide-text"><small>STEP IN STYLE</small><h2>SHOES<br><i>COLLECTION</i></h2><p>Comfortable & Trendy Shoes.</p><button class="slide-btn" onclick="openCat('shoe')">Shop Shoes →</button></div><div class="slide-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"></div></div>
-<div class="slide" style="background:linear-gradient(100deg,#2e001a,#ff5e9e)"><div class="slide-text"><small>SMART THERMOS</small><h2>AURELVO<br><i>BOTTLE</i></h2><p>Temperature Display, Hot & Cold 24 Hours.</p><button class="slide-btn" onclick="openCat('bottle')">Shop Bottles →</button></div><div class="slide-img"><img src="bottle.jpg" onerror="this.src='https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80'"></div></div>
+<div class="slide" style="background:linear-gradient(100deg,#2e001a,#ff5e9e)"><div class="slide-text"><small>SMART THERMOS</small><h2>AURELVO<br><i>BOTTLE</i></h2><p>Hot & Cold 24 Hours.</p><button class="slide-btn" onclick="openCat('bottle')">Shop Bottles →</button></div><div class="slide-img"><img src="bottle.jpg" onerror="this.src='https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=80'"></div></div>
 <div class="slide" style="background:linear-gradient(100deg,#1a0000,#3a0a0a)"><div class="slide-text"><small>PREMIUM</small><h2>SHOULDER<br><i>BAGS</i></h2><p>Style That Completes You.</p><button class="slide-btn" onclick="openCat('bag')">Shop Now →</button></div><div class="slide-img"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80"></div></div>
 <button class="prev" onclick="plusSlide(-1)">❮</button><button class="next" onclick="plusSlide(1)">❯</button>
 <div class="dots"><button class="dot active" onclick="currentSlide(0)"></button><button class="dot" onclick="currentSlide(1)"></button><button class="dot" onclick="currentSlide(2)"></button><button class="dot" onclick="currentSlide(3)"></button><button class="dot" onclick="currentSlide(4)"></button></div>
@@ -101,17 +93,40 @@ footer b{color:#d4af37}
 
 <div class="section"><h2>Why Aurelvo?</h2></div>
 <div style="max-width:1200px;margin:auto;padding:0 16px 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px">
-<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>🚚 Fast Delivery</b><p style="color:#888;font-size:13px">3 to 5 Days All Pakistan</p></div>
-<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💵 Cash on Delivery</b><p style="color:#888;font-size:13px">Pehle product dekho, phir paisa do</p></div>
-<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>✅ Best Quality</b><p style="color:#888;font-size:13px">100% Checked Products</p></div>
-<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💬 WhatsApp Support</b><p style="color:#888;font-size:13px">03098890935 - 9AM to 9PM</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>🚚 Fast Delivery</b><p style="color:#888">3 to 5 Days All Pakistan</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💵 Cash on Delivery</b><p style="color:#888">Pehle product dekho, phir paisa do</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>✅ Best Quality</b><p style="color:#888">100% Checked Products</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💬 WhatsApp Support</b><p style="color:#888">03098890935 - 9AM to 9PM</p></div>
 </div>
 
-<a class="wa-float" href="https://wa.me/923098890935?text=Hello! I want to order from Aurelvo Collection.">💬</a>
-<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-<footer><b>AURELVO COLLECTION</b><br>Kanganpur, Pakistan | WhatsApp: 03098890935 | aurelvo.collections@gmail.com<br>JazzCash: 03098890935 • Easypaisa: 03289598403 • Cash on Delivery<br>© 2026 Aurelvo Collection</footer>
+<div class="section"><h2>⭐ Customer Reviews</h2><p>Hamare khush customers</p></div>
+<div style="max-width:1200px;margin:auto;padding:0 16px 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px">
+<div style="background:#111;padding:20px;border-radius:16px;border:1px solid #222"><div style="color:#d4af37">★★★★★</div><p style="color:#ccc;margin:10px 0">"Bag ki quality boht achi hai, delivery bhi time pe mili. Highly recommended!"</p><b>Ahmed - Lahore</b></div>
+<div style="background:#111;padding:20px;border-radius:16px;border:1px solid #222"><div style="color:#d4af37">★★★★★</div><p style="color:#ccc;margin:10px 0">"Bottle boht pyari hai, temperature display sahi kaam karta hai."</p><b>Fatima - Karachi</b></div>
+<div style="background:#111;padding:20px;border-radius:16px;border:1px solid #222"><div style="color:#d4af37">★★★★★</div><p style="color:#ccc;margin:10px 0">"Shoes comfortable hain, size bilkul perfect aaya. COD best hai."</p><b>Ali - Islamabad</b></div>
+</div>
 
-<div id="detailModal" class="modal"><div class="modalBox"><div class="detail-flex"><div style="flex:1;min-width:300px"><img id="dImg"><div id="dThumbs"></div></div><div class="detail-info"><h2 id="dName"></h2><p id="dCat"></p><div id="dPrice" style="font-size:24px;color:#d4af37;font-weight:800"></div><p id="dFree" style="color:#25D366;font-weight:700"></p><p id="dAvg"></p><p id="dDesc"></p><div class="timer-box">⏰ OFFER ENDS IN<br><b id="timerText">23 : 59 : 42</b></div><div class="stock-bar"><div class="stock-fill"></div></div><p style="font-size:13px;color:#ff6b6b">🔥 Only 7 left in stock</p><div class="qty"><b>Qty:</b><button onclick="changeQty(-1)">-</button><span id="qtyDisplay">1</span><button onclick="changeQty(1)">+</button></div><button onclick="buyNowFromDetail()" style="width:100%;background:#d4af37;padding:14px;border:none;border-radius:10px;font-weight:900;cursor:pointer">ORDER NOW 🛒</button><a id="waLink" target="_blank" style="display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:10px;font-weight:800;margin-top:8px">💬 Order on WhatsApp</a><button onclick="shareProduct()" style="width:100%;background:#222;color:#fff;padding:12px;border:none;border-radius:10px;margin-top:8px;cursor:pointer">🔗 Share Product</button><button onclick="closeDetail()" style="width:100%;background:#333;color:#fff;padding:11px;border:none;border-radius:10px;margin-top:8px;cursor:pointer">Close</button><div id="dReviews" style="margin-top:16px"></div><div style="background:#1a1a1a;padding:12px;border-radius:10px;margin-top:10px"><b>Write a Review</b><div><button class="star-btn" onclick="setStars(1)">★</button><button class="star-btn" onclick="setStars(2)">★</button><button class="star-btn" onclick="setStars(3)">★</button><button class="star-btn" onclick="setStars(4)">★</button><button class="star-btn" onclick="setStars(5)">★</button></div><input id="rName" placeholder="Your Name" style="width:100%;padding:10px;background:#000;color:#fff;border:1px solid #333;border-radius:8px;margin:6px 0"><textarea id="rText" placeholder="Review..." style="width:100%;padding:10px;background:#000;color:#fff;border:1px solid #333;border-radius:8px"></textarea><button onclick="submitReview()" style="width:100%;background:#d4af37;padding:11px;border:none;border-radius:8px;font-weight:800;cursor:pointer">Submit Review</button></div></div></div></div></div>
+<div class="section"><h2>❓ Aksar Sawal</h2></div>
+<div style="max-width:800px;margin:auto;padding:0 16px 24px">
+<details style="background:#111;padding:16px;border-radius:12px;margin-bottom:10px;border:1px solid #222"><summary style="font-weight:800;cursor:pointer">Delivery kitne din me hogi?</summary><p style="color:#aaa;margin-top:8px">3 se 5 din me All Pakistan delivery ho jati hai.</p></details>
+<details style="background:#111;padding:16px;border-radius:12px;margin-bottom:10px;border:1px solid #222"><summary style="font-weight:800;cursor:pointer">Cash on Delivery hai?</summary><p style="color:#aaa;margin-top:8px">Ji haan, pehle product check karo phir paisa do.</p></details>
+<details style="background:#111;padding:16px;border-radius:12px;border:1px solid #222"><summary style="font-weight:800;cursor:pointer">Return / Exchange hoga?</summary><p style="color:#aaa;margin-top:8px">Kharab product 7 din me exchange ho jayega. WhatsApp: 03098890935</p></details>
+</div>
+
+<a class="wa-float" href="https://wa.me/923098890935?text=Hello! I want to order from Aurelvo.">💬</a>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<footer>
+<div style="max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px">
+<div><b>AURELVO COLLECTION</b><p>Premium Bags, Shoes & Bottles<br>Cash on Delivery All Pakistan</p></div>
+<div><b>Quick Links</b><p><a href="#" onclick="goNav('all')">Shop All</a><br><a href="#" onclick="goNav('best')">Best Sellers</a><br><a href="#" onclick="goNav('categories')">Categories</a></p></div>
+<div><b>Contact</b><p>WhatsApp: 03098890935<br>Email: aurelvo.collections@gmail.com<br>Kanganpur, Pakistan</p></div>
+<div><b>Payment</b><p>Cash on Delivery<br>JazzCash: 03098890935<br>Easypaisa: 03289598403</p></div>
+</div>
+<p style="text-align:center;margin-top:20px">© 2026 Aurelvo Collection - All Rights Reserved</p>
+</footer>
+
+<div id="detailModal" class="modal"><div class="modalBox"><div class="detail-flex"><div style="flex:1;min-width:300px"><img id="dImg"><div id="dThumbs"></div></div><div class="detail-info"><h2 id="dName"></h2><p id="dCat"></p><div id="dPrice" style="font-size:24px;color:#d4af37;font-weight:800"></div><p id="dFree" style="color:#25D366;font-weight:700"></p><p id="dAvg"></p><p id="dDesc"></p><div class="timer-box">⏰ OFFER ENDS IN<br><b id="timerText" style="color:#d4af37;font-size:20px">23:59:42</b></div><div class="stock-bar"><div class="stock-fill"></div></div><p style="color:#ff6b6b">🔥 Only 7 left in stock</p><div class="qty"><b>Qty:</b><button onclick="changeQty(-1)">-</button><span id="qtyDisplay">1</span><button onclick="changeQty(1)">+</button></div><button onclick="buyNowFromDetail()" style="width:100%;background:#d4af37;padding:14px;border:none;border-radius:10px;font-weight:900;cursor:pointer;margin-top:10px">ORDER NOW 🛒</button><a id="waLink" target="_blank" style="display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:10px;font-weight:800;margin-top:8px">💬 Order on WhatsApp</a><button onclick="shareProduct()" style="width:100%;background:#222;color:#fff;padding:12px;border:none;border-radius:10px;margin-top:8px;cursor:pointer">🔗 Share Product</button><button onclick="closeDetail()" style="width:100%;background:#333;color:#fff;padding:11px;border:none;border-radius:10px;margin-top:8px;cursor:pointer">Close</button><div id="dReviews"></div></div></div></div></div>
 
 <div id="orderModal" class="modal"><div class="orderBox"><div id="formBox"><h2 style="text-align:center">Place Your Order</h2><p id="selectedProduct" style="text-align:center;color:#777"></p><p id="totalDisplay" style="font-weight:800"></p><input id="cName" placeholder="Your Name *"><input id="cPhone" placeholder="Mobile *"><input id="cCity" placeholder="City *"><textarea id="cAddress" placeholder="Complete Address *"></textarea><select id="cPayment"><option>Cash on Delivery</option><option>JazzCash</option><option>Easypaisa</option></select><button id="confirmBtn" onclick="confirmOrder()">Confirm Order ✅</button><button onclick="closeModal()" style="background:#eee;color:#000">Cancel</button></div><div id="successBox" style="display:none;text-align:center"><h2 style="color:green">✅ Order Received!</h2><p id="successQtyText"></p><p>Order ID: <span id="showOrderId"></span></p><button onclick="closeModal()">Continue Shopping</button></div></div></div>
 
@@ -119,40 +134,29 @@ footer b{color:#d4af37}
 const SHEET_CSV_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1469332574&single=true&output=csv";
 const SHEET_EDIT_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pubhtml";
 const ORDER_URL="https://script.google.com/macros/s/AKfycbxeFVQWRD-uNZ9ioLa_HnFodJk3ZazpR5ShKPKl7u2afb-XVNUKwnYsOIaEiLLlkaAH/exec";
-const DELIVERY_CHARGE=250;
-let allProducts=[],currentCat='all',currentMode='all',currentProduct=null,currentQty=1,currentReviewProduct="",selectedStars=5,slideIdx=0,slideTimer=null,logoClicks=0;
+let allProducts=[],currentCat='all',currentMode='all',currentProduct=null,currentQty=1,slideIdx=0,slideTimer,logoClicks=0;
 function adminClick(){logoClicks++;if(logoClicks>=5){logoClicks=0;window.open(SHEET_EDIT_URL,"_blank");}setTimeout(()=>logoClicks=0,3000);}
-window.onscroll=()=>{document.getElementById('topBtn').style.display=window.scrollY>500?'block':'none';};
+window.onscroll=()=>topBtn.style.display=scrollY>500?'block':'none';
 function showSlide(n){let s=document.querySelectorAll('.slide'),d=document.querySelectorAll('.dot');slideIdx=(n+s.length)%s.length;s.forEach((x,i)=>x.classList.toggle('active',i===slideIdx));d.forEach((x,i)=>x.classList.toggle('active',i===slideIdx));}
-function plusSlide(n){showSlide(slideIdx+n);resetSlider();}
-function currentSlide(n){showSlide(n);resetSlider();}
+function plusSlide(n){showSlide(slideIdx+n);resetSlider();}function currentSlide(n){showSlide(n);resetSlider();}
 function resetSlider(){clearInterval(slideTimer);slideTimer=setInterval(()=>showSlide(slideIdx+1),4000);}resetSlider();
-function goNav(t,btn){if(btn){document.querySelectorAll('header nav a').forEach(a=>a.classList.remove('active'));btn.classList.add('active');}if(t==='home'){window.scrollTo({top:0,behavior:'smooth'});return;}if(t==='categories'){document.getElementById('catSection').scrollIntoView({behavior:'smooth'});return;}if(t==='about'){window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});return;}currentMode=t==='best'?'best':'all';currentCat='all';document.getElementById('shopTitle').innerText=t==='best'?'Shop - Best Sellers':'Shop All Products';filterProducts();document.getElementById('shopTitle').scrollIntoView({behavior:'smooth'});}
-function normalizeCat(c){return(c||'').toLowerCase().trim().replace(/watches/g,'watch').replace(/shoes/g,'shoe');}
-function openCat(c){currentCat=normalizeCat(c);currentMode='all';document.getElementById('shopTitle').innerText='Shop - '+c;filterProducts();document.getElementById('shopTitle').scrollIntoView({behavior:'smooth'});}
-function setCat(c){currentCat=normalizeCat(c);currentMode='all';filterProducts();}
-function getReviews(n){try{return JSON.parse(localStorage.getItem("reviews_"+n)||"[]")}catch(e){return[]}}
-function getAvgStars(n){let r=getReviews(n);if(!r.length)return"";return"⭐ "+(r.reduce((x,y)=>x+y.stars,0)/r.length).toFixed(1)+" ("+r.length+" Reviews)";}
-function renderReviews(n){let l=getReviews(n);document.getElementById("dAvg").innerText=getAvgStars(n)||"No reviews yet";document.getElementById("dReviews").innerHTML=l.length?'<h3>⭐ Reviews</h3>'+l.map(r=>`<div style="background:#1a1a1a;padding:10px;border-radius:10px;margin-top:8px"><b>${r.name}</b> <span style="color:#d4af37">${"★".repeat(r.stars)}</span><p>${r.text}</p></div>`).join(''):'<p style="color:#888">No reviews yet.</p>';}
-function setStars(n){selectedStars=n;document.querySelectorAll(".star-btn").forEach((b,i)=>{b.style.color=i<n?"#d4af37":"#555";b.style.fontSize="26px";b.style.background="none";b.style.border="none";b.style.cursor="pointer";});}
-function submitReview(){let name=document.getElementById("rName").value.trim(),text=document.getElementById("rText").value.trim();if(!name||!text)return alert("Enter name and review");let l=getReviews(currentReviewProduct);l.unshift({name,text,stars:selectedStars});localStorage.setItem("reviews_"+currentReviewProduct,JSON.stringify(l));renderReviews(currentReviewProduct);alert("Review added!");}
+function goNav(t,btn){if(btn){document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));btn.classList.add('active');}if(t==='home')return scrollTo({top:0,behavior:'smooth'});if(t==='categories')return catSection.scrollIntoView({behavior:'smooth'});if(t==='about')return scrollTo({top:document.body.scrollHeight,behavior:'smooth'});currentMode=t==='best'?'best':'all';currentCat='all';shopTitle.innerText=t==='best'?'Best Sellers':'Shop All Products';filterProducts();shopTitle.scrollIntoView({behavior:'smooth'});}
+function normalizeCat(c){return(c||'').toLowerCase().trim().replace(/shoes/g,'shoe');}
+function openCat(c){currentCat=normalizeCat(c);filterProducts();shopTitle.scrollIntoView({behavior:'smooth'});}
+function setCat(c){currentCat=normalizeCat(c);filterProducts();}
+function isBest(p){return['yes','y','1','true'].includes((p.bestseller||'').toLowerCase());}
 function getFirstImg(p){return(p.img||'').split('|')[0].trim()||'https://via.placeholder.com/400';}
-function getAllImgs(p){let a=(p.img||'').split('|').map(s=>s.trim()).filter(Boolean);return a.length?a:['https://via.placeholder.com/400'];}
-function changeMainImg(src,el){document.getElementById("dImg").src=src;document.querySelectorAll("#dThumbs img").forEach(i=>i.classList.remove('active'));if(el)el.classList.add('active');}
-function shareProduct(){window.open("https://wa.me/?text="+encodeURIComponent("Check this on Aurelvo: "+currentProduct.name+" - Rs "+currentProduct.price+" https://aurelvocollection.com/"));}
-function openProduct(name){let p=allProducts.find(x=>x.name.toLowerCase()==name.toLowerCase());if(!p)return;let price=parseInt(String(p.price||0).replace(/[^0-9]/g,''))||0;currentReviewProduct=p.name;currentProduct={name:p.name,price};currentQty=1;document.getElementById("qtyDisplay").innerText="1";setStars(5);let imgs=getAllImgs(p);document.getElementById("dImg").src=imgs[0];document.getElementById("dThumbs").innerHTML=imgs.length>1?imgs.map((s,i)=>`<img class="thumb ${i===0?'active':''}" src="${s}" onclick="changeMainImg('${s}',this)">`).join(''):'';document.getElementById("dName").innerText=p.name;document.getElementById("dCat").innerText=(p.cat||'')+" • "+(p.sales||0)+" Sold";document.getElementById("dDesc").innerText=p.desc||'Best Quality Product. COD All Pakistan.';let delivery=price>=3000?0:250;document.getElementById("dPrice").innerText="Rs "+price+(delivery?" + Rs 250 Delivery":" + FREE Delivery");document.getElementById("dFree").innerText=delivery?"🚚 Rs "+(3000-price)+" ki aur shopping pe Delivery FREE!":"🎉 Mubarak! Is product pe Delivery FREE hai";document.getElementById("waLink").href="https://wa.me/923098890935?text="+encodeURIComponent("I want to order "+p.name+" - Rs "+price);renderReviews(p.name);document.getElementById("detailModal").style.display="flex";startTimer();}
-function closeDetail(){document.getElementById("detailModal").style.display="none";}
-function buyNowFromDetail(){closeDetail();let totalPrice=currentProduct.price*currentQty;let delivery=totalPrice>=3000?0:250;document.getElementById("selectedProduct").innerText=currentProduct.name+" x "+currentQty;document.getElementById("totalDisplay").innerText="Total: Rs "+(totalPrice+delivery)+(delivery?" (incl Delivery Rs 250)":" (FREE Delivery)");document.getElementById("formBox").style.display="block";document.getElementById("successBox").style.display="none";document.getElementById("orderModal").style.display="flex";}
-function isBest(p){return['yes','y','1','true'].includes((p.bestseller||"").toLowerCase().trim());}
-function cardHTML(p){let price=parseInt(String(p.price||0).replace(/[^0-9]/g,''))||0,old=parseInt(String(p.old||0).replace(/[^0-9]/g,''))||0,off=old>price?Math.round(((old-price)/old)*100):0,safe=(p.name||'').replace(/'/g,"");return`<div class="card">${isBest(p)?'<span class="badge">BEST SELLER</span>':''}${off?`<span class="badge2">${off}% OFF</span>`:''}<img src="${getFirstImg(p)}" onclick="openProduct('${safe}')"><div class="card-body"><h3 onclick="openProduct('${safe}')">${p.name}</h3><span class="price">Rs ${price}</span> ${old?`<span class="old">Rs ${old}</span>`:''}<p style="font-size:12px;color:#d4af37">${getAvgStars(p.name)||'★ New'}</p><p style="font-size:12px;color:#888">${p.cat||''} • ${p.sales} Sold</p><button class="addbtn" onclick="openProduct('${safe}')">View Product →</button></div></div>`;}
-function getCatImage(c){c=(c||'').toLowerCase();if(c.includes('watch'))return'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=300&q=80';if(c.includes('shoe'))return'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=300&q=80';if(c.includes('bag'))return'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=300&q=80';if(c.includes('bott'))return'bottle.jpg';return'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=300&q=80';}
-function filterProducts(){let q=document.getElementById('searchInput').value.toLowerCase().trim();let list=currentMode==='best'?allProducts.filter(isBest):[...allProducts];let f=list.filter(p=>(currentCat==='all'||normalizeCat(p.cat).includes(currentCat))&&(!q||p.name.toLowerCase().includes(q)||(p.cat||'').toLowerCase().includes(q)));let best=allProducts.filter(isBest);document.getElementById('homeGrid').innerHTML=(best.length?best:allProducts).slice(0,4).map(cardHTML).join('');document.getElementById('bagsGrid').innerHTML=allProducts.filter(p=>(p.cat||'').toLowerCase().includes('bag')).slice(0,4).map(cardHTML).join('')||'<p style="color:#888;padding:10px">No Bags yet</p>';document.getElementById('shoesGrid').innerHTML=allProducts.filter(p=>(p.cat||'').toLowerCase().includes('shoe')).slice(0,4).map(cardHTML).join('')||'<p style="color:#888;padding:10px">No Shoes yet</p>';document.getElementById('bottleGrid').innerHTML=allProducts.filter(p=>(p.cat||'').toLowerCase().includes('bott')).slice(0,4).map(cardHTML).join('')||'<p style="color:#888;padding:10px">No Bottles yet</p>';document.getElementById('grid').innerHTML=f.length?f.map(cardHTML).join(''):'<p style="color:#888;padding:15px">No product found</p>';let cats={};allProducts.forEach(p=>{let c=(p.cat||'New').trim();cats[c]=(cats[c]||0)+1;});document.getElementById('catBar').innerHTML=`<button onclick="setCat('all')" style="background:#d4af37;padding:10px 18px;border-radius:20px;font-weight:800;border:none;cursor:pointer">All (${allProducts.length})</button>`+Object.keys(cats).map(c=>`<button onclick="setCat('${c}')" style="background:#111;color:#fff;border:1px solid #333;padding:10px 18px;border-radius:20px;cursor:pointer;white-space:nowrap">${c} (${cats[c]})</button>`).join('');document.getElementById('catRow').innerHTML=Object.keys(cats).map(c=>`<div class="cat-card" onclick="openCat('${c}')"><img src="${getCatImage(c)}"><b>${c}</b><span>${cats[c]} Products</span><small>Tap to View →</small></div>`).join('');}
-function parseCSV(t){const rows=[];let row=[],cell='',q=false;for(let i=0;i<t.length;i++){const ch=t[i],nx=t[i+1];if(ch==='"'&&q&&nx==='"'){cell+='"';i++;}else if(ch==='"'){q=!q;}else if(ch===','&&!q){row.push(cell);cell='';}else if((ch==='\n'||ch==='\r')&&!q){if(ch==='\r'&&nx==='\n')i++;row.push(cell);cell='';if(row.some(v=>v.trim()))rows.push(row);row=[];}else cell+=ch;}row.push(cell);if(row.some(v=>v.trim()))rows.push(row);return rows;}
-async function loadSheet(){try{const res=await fetch(SHEET_CSV_URL+"&t="+Date.now());const rows=parseCSV(await res.text());const h=rows[0].map(x=>x.trim().toLowerCase());allProducts=rows.slice(1).map(v=>{let o={};h.forEach((hh,i)=>o[hh]=String(v[i]||'').trim());return o;}).filter(p=>p.name);allProducts.forEach(p=>p.sales=parseInt(p.sales||0)||0);allProducts.sort((a,b)=>b.sales-a.sales);filterProducts();}catch(e){document.getElementById('grid').innerHTML='<p style="color:red">Products not loading</p>';}}
-function changeQty(v){currentQty=Math.max(1,Math.min(20,currentQty+v));document.getElementById("qtyDisplay").innerText=currentQty;}
-function closeModal(){document.getElementById("orderModal").style.display="none";}
-function confirmOrder(){let name=cName.value.trim(),phone=cPhone.value.trim(),city=cCity.value.trim(),address=cAddress.value.trim(),payment=cPayment.value;if(!name||!phone||!city||!address)return alert("Please fill all fields");let btn=document.getElementById("confirmBtn");btn.innerText="Sending...";btn.disabled=true;let totalPrice=currentProduct.price*currentQty,delivery=totalPrice>=3000?0:250,total=totalPrice+delivery;fetch(ORDER_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({name,phone,address,city,product:currentProduct.name,price:currentProduct.price,qty:currentQty,payment,delivery,total})}).then(()=>{formBox.style.display="none";successBox.style.display="block";successQtyText.innerText=currentQty+" x "+currentProduct.name+" - Total Rs "+total;showOrderId.innerText="ORD-"+Date.now();btn.innerText="Confirm Order ✅";btn.disabled=false;});}
-let timerInt;function startTimer(){let s=86382;clearInterval(timerInt);timerInt=setInterval(()=>{s--;let el=document.getElementById("timerText");if(el)el.innerText=String(Math.floor(s/3600)).padStart(2,'0')+" : "+String(Math.floor(s%3600/60)).padStart(2,'0')+" : "+String(s%60).padStart(2,'0');},1000);}
+function cardHTML(p){let price=+String(p.price).replace(/[^0-9]/g,'')||0,old=+String(p.old||0).replace(/[^0-9]/g,'')||0,safe=p.name.replace(/'/g,'');return`<div class="card">${isBest(p)?'<span class="badge">BEST SELLER</span>':''}${old>price?`<span class="badge2">${Math.round((old-price)/old*100)}% OFF</span>`:''}<img src="${getFirstImg(p)}" onclick="openProduct('${safe}')"><div class="card-body"><h3 onclick="openProduct('${safe}')">${p.name}</h3><span class="price">Rs ${price}</span> ${old?`<span class="old">Rs ${old}</span>`:''}<p style="color:#888;font-size:12px">${p.cat} • ${p.sales} Sold</p><button class="addbtn" onclick="openProduct('${safe}')">View Product →</button></div></div>`;}
+function filterProducts(){let q=searchInput.value.toLowerCase();let list=currentMode==='best'?allProducts.filter(isBest):allProducts;let f=list.filter(p=>(currentCat==='all'||normalizeCat(p.cat).includes(currentCat))&&(!q||p.name.toLowerCase().includes(q)));homeGrid.innerHTML=(allProducts.filter(isBest).length?allProducts.filter(isBest):allProducts).slice(0,4).map(cardHTML).join('');bagsGrid.innerHTML=allProducts.filter(p=>p.cat.toLowerCase().includes('bag')).slice(0,4).map(cardHTML).join('')||'No Bags';shoesGrid.innerHTML=allProducts.filter(p=>p.cat.toLowerCase().includes('shoe')).slice(0,4).map(cardHTML).join('')||'No Shoes';bottleGrid.innerHTML=allProducts.filter(p=>p.cat.toLowerCase().includes('bott')).slice(0,4).map(cardHTML).join('')||'No Bottles';grid.innerHTML=f.map(cardHTML).join('')||'No product found';let cats={};allProducts.forEach(p=>cats[p.cat]=(cats[p.cat]||0)+1);catBar.innerHTML=`<button onclick="setCat('all')" style="background:#d4af37;padding:10px 18px;border-radius:20px;border:none;font-weight:800;cursor:pointer">All (${allProducts.length})</button>`+Object.keys(cats).map(c=>`<button onclick="setCat('${c}')" style="background:#111;color:#fff;border:1px solid #333;padding:10px 18px;border-radius:20px;cursor:pointer;white-space:nowrap">${c} (${cats[c]})</button>`).join('');catRow.innerHTML=Object.keys(cats).map(c=>`<div class="cat-card" onclick="openCat('${c}')"><img src="${getFirstImg(allProducts.find(p=>p.cat===c))}"><b>${c}</b><span>${cats[c]} Products</span></div>`).join('');}
+function openProduct(name){let p=allProducts.find(x=>x.name===name);if(!p)return;let price=+String(p.price).replace(/[^0-9]/g,'');currentProduct={name:p.name,price};currentQty=1;qtyDisplay.innerText=1;let imgs=p.img.split('|').map(s=>s.trim()).filter(Boolean);dImg.src=imgs[0];dThumbs.innerHTML=imgs.map((s,i)=>`<img class="thumb ${i==0?'active':''}" src="${s}" onclick="dImg.src='${s}'">`).join('');dName.innerText=p.name;dCat.innerText=p.cat;dDesc.innerText=p.desc||'Premium Quality. COD All Pakistan.';dPrice.innerText='Rs '+price+(price>=3000?' + FREE Delivery':' + Rs 250 Delivery');dFree.innerText=price>=3000?'🎉 Delivery FREE hai':'🚚 Rs '+(3000-price)+' aur shopping pe Delivery FREE';waLink.href='https://wa.me/923098890935?text='+encodeURIComponent('I want '+p.name+' Rs '+price);detailModal.style.display='flex';}
+function closeDetail(){detailModal.style.display='none';}
+function shareProduct(){open('https://wa.me/?text='+encodeURIComponent(currentProduct.name+' Rs '+currentProduct.price+' https://aurelvocollection.com/'));}
+function changeQty(v){currentQty=Math.max(1,currentQty+v);qtyDisplay.innerText=currentQty;}
+function buyNowFromDetail(){closeDetail();let t=currentProduct.price*currentQty,d=t>=3000?0:250;selectedProduct.innerText=currentProduct.name+' x '+currentQty;totalDisplay.innerText='Total: Rs '+(t+d);formBox.style.display='block';successBox.style.display='none';orderModal.style.display='flex';}
+function closeModal(){orderModal.style.display='none';}
+function confirmOrder(){if(!cName.value||!cPhone.value||!cCity.value||!cAddress.value)return alert('Sab fill karo');let t=currentProduct.price*currentQty,d=t>=3000?0:250;fetch(ORDER_URL,{method:'POST',mode:'no-cors',body:JSON.stringify({name:cName.value,phone:cPhone.value,city:cCity.value,address:cAddress.value,product:currentProduct.name,price:currentProduct.price,qty:currentQty,payment:cPayment.value,delivery:d,total:t+d})}).then(()=>{formBox.style.display='none';successBox.style.display='block';successQtyText.innerText='Total Rs '+(t+d);showOrderId.innerText='ORD-'+Date.now();});}
+function parseCSV(t){let rows=[],row=[],cell='',q=false;for(let i=0;i<t.length;i++){let ch=t[i];if(ch==='"')q=!q;else if(ch===','&&!q){row.push(cell);cell='';}else if(ch==='\n'&&!q){row.push(cell);rows.push(row);row=[];cell='';}else cell+=ch;}row.push(cell);rows.push(row);return rows;}
+async function loadSheet(){let r=await fetch(SHEET_CSV_URL+'&t='+Date.now());let rows=parseCSV(await r.text());let h=rows[0].map(x=>x.trim().toLowerCase());allProducts=rows.slice(1).map(v=>{let o={};h.forEach((hh,i)=>o[hh]=(v[i]||'').trim());return o;}).filter(p=>p.name);allProducts.forEach(p=>p.sales=+p.sales||0);filterProducts();}
 loadSheet();
 </script>
 </body>
