@@ -14,14 +14,16 @@ header nav a{color:#ccc}header nav a.active{color:#d4af37}
 .search input{flex:1;background:transparent;border:none;padding:11px 14px;color:#fff;outline:none}
 .search button{background:#d4af37;border:none;padding:0 16px;font-weight:800;cursor:pointer}
 .lux-slider{position:relative;max-width:1200px;margin:18px auto;border-radius:20px;overflow:hidden;height:360px;background:#000;border:1px solid #d4af37}
-.lux-slide{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:30px;flex-direction:column}
+.lux-slide{position:absolute;inset:0;display:none;align-items:center;gap:20px;padding:30px}
 .lux-slide.active{display:flex}
-.lux-slide small{color:#d4af37;letter-spacing:5px;font-weight:800;font-size:13px}
-.lux-slide h2{font-family:Georgia,serif;font-size:56px;line-height:1;margin:12px 0;color:#fff;letter-spacing:2px}
-.lux-slide h2 i{color:#d4af37}
-.lux-slide p{color:#ddd;margin-bottom:20px;font-size:16px}
+.lux-slide-text{flex:1;text-align:left}
+.lux-slide-text small{color:#d4af37;letter-spacing:5px;font-weight:800;font-size:13px}
+.lux-slide-text h2{font-family:Georgia,serif;font-size:52px;line-height:1;margin:12px 0;color:#fff}
+.lux-slide-text h2 i{color:#d4af37}
+.lux-slide-text p{color:#ddd;margin-bottom:20px}
+.lux-slide-img{flex:1;text-align:center}
+.lux-slide-img img{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:18px;border:2px solid #d4af37}
 .lux-btn{background:linear-gradient(90deg,#d4af37,#f5d67a);color:#000;padding:13px 30px;border-radius:25px;font-weight:900;border:none;cursor:pointer;font-size:15px}
-.lux-line{width:80px;height:2px;background:#d4af37;margin:10px auto}
 .prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);color:#d4af37;border:1px solid #d4af37;width:42px;height:42px;border-radius:50%;cursor:pointer;z-index:5}.prev{left:12px}.next{right:12px}
 .section{max-width:1200px;margin:auto;padding:24px 16px 6px}.section h2{font-family:Georgia,serif;letter-spacing:1px}.section p{color:#888;font-size:13px}
 .cat-row{display:flex;overflow-x:auto;gap:12px;padding:12px 16px;max-width:1200px;margin:auto;scrollbar-width:none}
@@ -52,7 +54,7 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px;borde
 .thumb{width:70px;height:70px;object-fit:cover;border:2px solid #ddd;border-radius:8px;cursor:pointer}.thumb.active{border:2px solid #d4af37}
 .timer-box{border:1px solid #d4af37;border-radius:12px;padding:12px;text-align:center;margin:12px 0}
 .stock-bar{height:8px;background:#222;border-radius:10px;overflow:hidden}.stock-fill{height:100%;background:#ff3b30;width:70%}
-@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.grid{grid-template-columns:repeat(2,1fr)}.card img{height:150px}.logo{font-size:20px}header nav{order:2;width:100%}.lux-slider{height:280px}.lux-slide h2{font-size:34px}#dImg{height:300px}}
+@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.grid{grid-template-columns:repeat(2,1fr)}.card img{height:150px}.logo{font-size:20px}header nav{order:2;width:100%}.lux-slider{height:auto}.lux-slide{flex-direction:column;text-align:center;padding:22px 16px 44px}.lux-slide-text{text-align:center}.lux-slide-text h2{font-size:32px}.lux-slide-img img{height:200px}#dImg{height:300px}}
 </style></head>
 <body>
 <div class="topbar">✦ PURE LUXURY ✦ FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY ALL PAKISTAN</div>
@@ -61,9 +63,9 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px;borde
 <div class="search"><input id="searchInput" placeholder="Search watch, bag, shoes, bottle, perfume..." onkeydown="if(event.key==='Enter')filterProducts()"><button onclick="filterProducts()">Search</button></div></header>
 
 <div class="lux-slider">
-  <div class="lux-slide active" style="background:radial-gradient(circle at center,#1a1400 0%,#000 70%)"><small>✦ PURE LUXURY ✦</small><div class="lux-line"></div><h2>AUREL<i>VO</i></h2><p>Premium Bags, Shoes, Bottles & Perfumes</p><button class="lux-btn" onclick="goNav('all')">Shop Now →</button></div>
-  <div class="lux-slide" style="background:radial-gradient(circle at center,#140a00 0%,#000 70%)"><small>✦ NEW COLLECTION ✦</small><div class="lux-line"></div><h2>PREMIUM<br><i>COLLECTION</i></h2><p>Style That Defines You</p><button class="lux-btn" onclick="openCat('bag')">Shop Bags →</button></div>
-  <div class="lux-slide" style="background:radial-gradient(circle at center,#0a1200 0%,#000 70%)"><small>✦ BEST SELLERS ✦</small><div class="lux-line"></div><h2>HOT<br><i>SELLING</i></h2><p>Most Loved Products of Pakistan</p><button class="lux-btn" onclick="goNav('best')">Shop Best Sellers →</button></div>
+  <div class="lux-slide active" style="background:radial-gradient(circle at center,#1a1400 0%,#000 70%)"><div class="lux-slide-text"><small>✦ PURE LUXURY ✦</small><h2>AUREL<i>VO</i></h2><p>Premium Bags, Shoes, Bottles & Perfumes</p><button class="lux-btn" onclick="goNav('all')">Shop Now →</button></div><div class="lux-slide-img"><img loading="lazy" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=400&q=70"></div></div>
+  <div class="lux-slide" style="background:radial-gradient(circle at center,#140a00 0%,#000 70%)"><div class="lux-slide-text"><small>✦ NEW COLLECTION ✦</small><h2>PREMIUM<br><i>COLLECTION</i></h2><p>Style That Defines You</p><button class="lux-btn" onclick="openCat('bag')">Shop Bags →</button></div><div class="lux-slide-img"><img loading="lazy" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=400&q=70"></div></div>
+  <div class="lux-slide" style="background:radial-gradient(circle at center,#0a1200 0%,#000 70%)"><div class="lux-slide-text"><small>✦ BEST SELLERS ✦</small><h2>HOT<br><i>SELLING</i></h2><p>Most Loved Products of Pakistan</p><button class="lux-btn" onclick="goNav('best')">Shop Best Sellers →</button></div><div class="lux-slide-img"><img loading="lazy" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=70"></div></div>
   <button class="prev" onclick="plusSlide(-1)">❮</button><button class="next" onclick="plusSlide(1)">❯</button>
 </div>
 
@@ -80,7 +82,7 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px;borde
 <div class="section"><h2>Why Aurelvo?</h2></div>
 <div style="max-width:1200px;margin:auto;padding:0 16px 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px">
 <div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>🚚 Fast Delivery</b><p style="color:#888">3 to 5 Days All Pakistan</p></div>
-<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💵 Cash on Delivery</b><p style="color:#888">Check your product first, then pay</p></div>
+<div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💵 Cash on Delivery</b><p style="color:#888">Pay when your order arrives</p></div>
 <div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>✅ Best Quality</b><p style="color:#888">100% Checked Products</p></div>
 <div style="background:#111;padding:18px;border-radius:14px;border:1px solid #222"><b>💬 WhatsApp Support</b><p style="color:#888">03098890935 - 9AM to 9PM</p></div></div>
 
@@ -93,7 +95,7 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px;borde
 <div class="section" id="faqSection"><h2>❓ Frequently Asked Questions</h2><p>Answers to common questions</p></div>
 <div style="max-width:800px;margin:auto;padding:0 16px 24px">
 <details><summary>How many days will delivery take?</summary><p>Delivery takes 3 to 5 working days all over Pakistan.</p></details>
-<details><summary>Is Cash on Delivery available?</summary><p>Yes, you can check your product first and then pay.</p></details>
+<details><summary>Is Cash on Delivery available?</summary><p>Yes, Cash on Delivery is available. You pay when your order arrives at your doorstep.</p></details>
 <details><summary>What is the delivery charge?</summary><p>Delivery is Rs 250. Orders over Rs 3000 get FREE delivery.</p></details>
 <details><summary>What if I receive a wrong or damaged product?</summary><p>Contact us on WhatsApp within 7 days with a video. We will exchange it.</p></details>
 <details><summary>How can I track my order?</summary><p>Message us on WhatsApp 03098890935 with your order ID and we will update you.</p></details>
