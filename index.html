@@ -1,44 +1,43 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AURELVO - Premium Branded Store</title>
-<meta name="description" content="Aurelvo Collection - Premium Bags, Shoes, Bottles & Perfumes. Cash on Delivery All Pakistan.">
-<link rel="icon" type="image/png" href="favicon.png?v=2">
+<title>AURELVO - Pure Luxury</title>
+<meta name="description" content="Aurelvo Collection - Pure Luxury. Premium Bags, Shoes, Bottles & Perfumes. Cash on Delivery All Pakistan.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}body{background:#000;color:#fff}a{color:#fff;text-decoration:none}
-.topbar{background:#d4af37;color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px}
-header{position:sticky;top:0;z-index:100;background:#000;border-bottom:1px solid #222;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.logo{font-size:26px;font-weight:900;letter-spacing:3px;cursor:pointer}.logo span{color:#d4af37}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}body{background:#080705;color:#fff}
+.topbar{background:linear-gradient(90deg,#d4af37,#f5d67a,#d4af37);color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px;letter-spacing:1px}
+header{position:sticky;top:0;z-index:100;background:#000;border-bottom:1px solid #d4af37;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.logo{font-size:26px;font-weight:900;letter-spacing:4px;cursor:pointer;font-family:Georgia,serif}.logo span{color:#d4af37}
 header nav{display:flex;gap:16px;font-size:13px;font-weight:700;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 header nav a{color:#ccc}header nav a.active{color:#d4af37}
-.search{flex:1;max-width:380px;display:flex;background:#111;border:1px solid #222;border-radius:25px;overflow:hidden;min-width:150px}
+.search{flex:1;max-width:380px;display:flex;background:#111;border:1px solid #d4af37;border-radius:25px;overflow:hidden;min-width:150px}
 .search input{flex:1;background:transparent;border:none;padding:11px 14px;color:#fff;outline:none}
 .search button{background:#d4af37;border:none;padding:0 16px;font-weight:800;cursor:pointer}
-.slider{position:relative;max-width:1200px;margin:18px auto;border-radius:20px;overflow:hidden;height:360px;background:#111}
-.slide{position:absolute;inset:0;display:none;align-items:center;gap:20px;padding:30px}.slide.active{display:flex}
-.slide-text{flex:1}.slide-text small{color:#d4af37;letter-spacing:3px;font-weight:800}
-.slide-text h2{font-size:48px;line-height:1;margin:10px 0}.slide-text h2 i{color:#d4af37;font-family:serif}
-.slide-text p{color:#ddd;margin:10px 0 18px}.slide-img{flex:1;text-align:center}
-.slide-img img{width:100%;max-width:420px;height:280px;object-fit:cover;border-radius:18px}
-.slide-btn{background:#d4af37;color:#000;padding:13px 26px;border-radius:25px;font-weight:900;border:none;cursor:pointer}
-.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);color:#fff;border:none;width:42px;height:42px;border-radius:50%;cursor:pointer;z-index:5}.prev{left:12px}.next{right:12px}
-.dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
-.dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.5);border:none;cursor:pointer}.dot.active{background:#d4af37;width:26px;border-radius:10px}
-.section{max-width:1200px;margin:auto;padding:24px 16px 6px}.section p{color:#888;font-size:13px}
+.lux-slider{position:relative;max-width:1200px;margin:18px auto;border-radius:20px;overflow:hidden;height:360px;background:#000;border:1px solid #d4af37}
+.lux-slide{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:30px;flex-direction:column}
+.lux-slide.active{display:flex}
+.lux-slide small{color:#d4af37;letter-spacing:5px;font-weight:800;font-size:13px}
+.lux-slide h2{font-family:Georgia,serif;font-size:56px;line-height:1;margin:12px 0;color:#fff;letter-spacing:2px}
+.lux-slide h2 i{color:#d4af37}
+.lux-slide p{color:#ddd;margin-bottom:20px;font-size:16px}
+.lux-btn{background:linear-gradient(90deg,#d4af37,#f5d67a);color:#000;padding:13px 30px;border-radius:25px;font-weight:900;border:none;cursor:pointer;font-size:15px}
+.lux-line{width:80px;height:2px;background:#d4af37;margin:10px auto}
+.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.6);color:#d4af37;border:1px solid #d4af37;width:42px;height:42px;border-radius:50%;cursor:pointer;z-index:5}.prev{left:12px}.next{right:12px}
+.section{max-width:1200px;margin:auto;padding:24px 16px 6px}.section h2{font-family:Georgia,serif;letter-spacing:1px}.section p{color:#888;font-size:13px}
 .cat-row{display:flex;overflow-x:auto;gap:12px;padding:12px 16px;max-width:1200px;margin:auto;scrollbar-width:none}
 .cat-card{background:#111;border:1px solid #2a2a2a;border-radius:18px;text-align:center;cursor:pointer;padding:14px 8px;min-width:130px}
 .cat-card img{width:95px;height:95px;object-fit:cover;border-radius:50%;border:3px solid #d4af37;display:block;margin:auto}
 .cat-card b{display:block;margin-top:10px}.cat-card span{color:#d4af37;font-size:12px;font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding:14px 16px;max-width:1200px;margin:auto}
-.card{background:#111;border:1px solid #222;border-radius:16px;overflow:hidden;position:relative}
+.card{background:#111;border:1px solid #2a2a2a;border-radius:16px;overflow:hidden;position:relative}
 .card img{width:100%;height:220px;object-fit:cover;cursor:pointer}.card-body{padding:12px}
 .price{color:#d4af37;font-weight:800}.old{color:#777;text-decoration:line-through;font-size:13px}
 .badge{position:absolute;top:10px;left:10px;background:#ff3b30;color:#fff;font-size:11px;padding:5px 10px;border-radius:20px;font-weight:800}
 .badge2{position:absolute;top:10px;right:10px;background:#d4af37;color:#000;font-size:11px;padding:5px 10px;border-radius:20px;font-weight:800}
-.addbtn{width:100%;background:#fff;border:none;padding:10px;border-radius:10px;font-weight:800;margin-top:10px;cursor:pointer}
+.addbtn{width:100%;background:#d4af37;border:none;padding:10px;border-radius:10px;font-weight:800;margin-top:10px;cursor:pointer;color:#000}
 .wa-float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:999}
 #topBtn{position:fixed;bottom:86px;right:24px;background:#d4af37;width:44px;height:44px;border-radius:50%;border:none;font-weight:900;cursor:pointer;display:none;z-index:999}
-footer{background:#0a0a0a;padding:30px 15px;color:#777;font-size:13px;line-height:1.8;border-top:1px solid #222}footer b{color:#d4af37}
+footer{background:#0a0a0a;padding:30px 15px;color:#777;font-size:13px;line-height:1.8;border-top:1px solid #d4af37}footer b{color:#d4af37}
 .policy-box{background:#111;padding:20px;border-radius:16px;border:1px solid #222;margin-bottom:12px}.policy-box h3{color:#d4af37;margin-bottom:6px}.policy-box p{color:#aaa;font-size:14px}
 details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px;border:1px solid #222}summary{font-weight:800;cursor:pointer}details p{color:#aaa;margin-top:8px}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:1000;display:none;align-items:center;justify-content:center;padding:12px}
@@ -53,23 +52,22 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px;borde
 .thumb{width:70px;height:70px;object-fit:cover;border:2px solid #ddd;border-radius:8px;cursor:pointer}.thumb.active{border:2px solid #d4af37}
 .timer-box{border:1px solid #d4af37;border-radius:12px;padding:12px;text-align:center;margin:12px 0}
 .stock-bar{height:8px;background:#222;border-radius:10px;overflow:hidden}.stock-fill{height:100%;background:#ff3b30;width:70%}
-@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.grid{grid-template-columns:repeat(2,1fr)}.card img{height:150px}.logo{font-size:20px}header nav{order:2;width:100%}.slider{height:auto}.slide{flex-direction:column;text-align:center;padding:22px 16px 44px}.slide-text h2{font-size:32px}.slide-img img{height:200px}#dImg{height:300px}}
+@media(max-width:700px){header{flex-wrap:wrap}.search{order:3;max-width:100%}.grid{grid-template-columns:repeat(2,1fr)}.card img{height:150px}.logo{font-size:20px}header nav{order:2;width:100%}.lux-slider{height:280px}.lux-slide h2{font-size:34px}#dImg{height:300px}}
 </style></head>
 <body>
-<div class="topbar">🔥 FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY ALL PAKISTAN</div>
+<div class="topbar">✦ PURE LUXURY ✦ FREE DELIVERY ON ORDERS OVER RS 3000 • CASH ON DELIVERY ALL PAKISTAN</div>
 <header><div class="logo" onclick="adminClick()">AUREL<span>VO</span></div>
 <nav><a href="#" class="active" onclick="goNav('home',this)">HOME</a><a href="#" onclick="goNav('all',this)">SHOP</a><a href="#" onclick="goNav('categories',this)">CATEGORIES</a><a href="#" onclick="goNav('best',this)">BEST SELLERS</a><a href="#" onclick="goNav('faq',this)">FAQ</a><a href="#" onclick="goNav('policy',this)">POLICY</a><a href="#" onclick="goNav('about',this)">ABOUT</a></nav>
 <div class="search"><input id="searchInput" placeholder="Search watch, bag, shoes, bottle, perfume..." onkeydown="if(event.key==='Enter')filterProducts()"><button onclick="filterProducts()">Search</button></div></header>
 
-<div class="slider">
-<div class="slide active" style="background:linear-gradient(100deg,#1a0f00,#3a1a00)"><div class="slide-text"><small>TRAVEL IN STYLE</small><h2>DUFFLE<br><i>BAGS</i></h2><p>Spacious, Stylish, Made For You.</p><button class="slide-btn" onclick="openCat('bag')">Shop Bags →</button></div><div class="slide-img"><img loading="lazy" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=400&q=70"></div></div>
-<div class="slide" style="background:linear-gradient(100deg,#000,#0a1a2e)"><div class="slide-text"><small>OUR NEW</small><h2>AURELVO<br><i>COLLECTION</i></h2><p>Premium Bags, Shoes, Bottles & Perfumes.</p><button class="slide-btn" onclick="goNav('all')">Shop Now →</button></div><div class="slide-img"><img loading="lazy" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=400&q=70"></div></div>
-<div class="slide" style="background:linear-gradient(100deg,#0a0a0a,#1a2a00)"><div class="slide-text"><small>STEP IN STYLE</small><h2>SHOES<br><i>COLLECTION</i></h2><p>Comfortable & Trendy Shoes.</p><button class="slide-btn" onclick="openCat('shoe')">Shop Shoes →</button></div><div class="slide-img"><img loading="lazy" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=70"></div></div>
-<button class="prev" onclick="plusSlide(-1)">❮</button><button class="next" onclick="plusSlide(1)">❯</button>
-<div class="dots"><button class="dot active" onclick="currentSlide(0)"></button><button class="dot" onclick="currentSlide(1)"></button><button class="dot" onclick="currentSlide(2)"></button></div></div>
+<div class="lux-slider">
+  <div class="lux-slide active" style="background:radial-gradient(circle at center,#1a1400 0%,#000 70%)"><small>✦ PURE LUXURY ✦</small><div class="lux-line"></div><h2>AUREL<i>VO</i></h2><p>Premium Bags, Shoes, Bottles & Perfumes</p><button class="lux-btn" onclick="goNav('all')">Shop Now →</button></div>
+  <div class="lux-slide" style="background:radial-gradient(circle at center,#140a00 0%,#000 70%)"><small>✦ NEW COLLECTION ✦</small><div class="lux-line"></div><h2>PREMIUM<br><i>COLLECTION</i></h2><p>Style That Defines You</p><button class="lux-btn" onclick="openCat('bag')">Shop Bags →</button></div>
+  <div class="lux-slide" style="background:radial-gradient(circle at center,#0a1200 0%,#000 70%)"><small>✦ BEST SELLERS ✦</small><div class="lux-line"></div><h2>HOT<br><i>SELLING</i></h2><p>Most Loved Products of Pakistan</p><button class="lux-btn" onclick="goNav('best')">Shop Best Sellers →</button></div>
+  <button class="prev" onclick="plusSlide(-1)">❮</button><button class="next" onclick="plusSlide(1)">❯</button>
+</div>
 
 <div id="loading" style="text-align:center;padding:30px;color:#d4af37;font-weight:800;font-size:18px">⏳ Loading Products...</div>
-
 <div class="section" id="catSection"><h2>Shop by Category</h2><p>Select your favorite category</p></div><div class="cat-row" id="catRow"></div>
 <div class="section" id="bestSection"><h2>🔥 Hot Selling</h2><p>Most Sold Products</p></div><div class="grid" id="homeGrid"></div>
 <div class="section"><h2>👜 Bags Collection</h2></div><div class="grid" id="bagsGrid"></div>
@@ -132,9 +130,8 @@ const ORDER_URL="https://script.google.com/macros/s/AKfycbxeFVQWRD-uNZ9ioLa_HnFo
 let allProducts=[],currentCat='all',currentMode='all',currentProduct=null,currentQty=1,slideIdx=0,slideTimer,timerInt,logoClicks=0;
 function adminClick(){logoClicks++;if(logoClicks>=5){logoClicks=0;window.open(SHEET_EDIT_URL,"_blank");}setTimeout(()=>logoClicks=0,3000);}
 window.onscroll=()=>document.getElementById('topBtn').style.display=scrollY>500?'block':'none';
-function showSlide(n){let s=document.querySelectorAll('.slide'),d=document.querySelectorAll('.dot');slideIdx=(n+s.length)%s.length;s.forEach((x,i)=>x.classList.toggle('active',i===slideIdx));d.forEach((x,i)=>x.classList.toggle('active',i===slideIdx));}
-function plusSlide(n){showSlide(slideIdx+n);resetSlider();}function currentSlide(n){showSlide(n);resetSlider();}
-function resetSlider(){clearInterval(slideTimer);slideTimer=setInterval(()=>showSlide(slideIdx+1),4000);}resetSlider();
+function showSlide(n){let s=document.querySelectorAll('.lux-slide');slideIdx=(n+s.length)%s.length;s.forEach((x,i)=>x.classList.toggle('active',i===slideIdx));}
+function plusSlide(n){showSlide(slideIdx+n);resetSlider();}function resetSlider(){clearInterval(slideTimer);slideTimer=setInterval(()=>showSlide(slideIdx+1),4000);}resetSlider();
 function startTimer(){let s=86382;clearInterval(timerInt);timerInt=setInterval(()=>{s--;let el=document.getElementById("timerText");if(el)el.innerText=String(Math.floor(s/3600)).padStart(2,'0')+" : "+String(Math.floor(s%3600/60)).padStart(2,'0')+" : "+String(s%60).padStart(2,'0');},1000);}
 function goNav(t,btn){if(btn){document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));btn.classList.add('active');}if(t==='home')return scrollTo({top:0,behavior:'smooth'});if(t==='categories')return document.getElementById('catSection').scrollIntoView({behavior:'smooth'});if(t==='faq')return document.getElementById('faqSection').scrollIntoView({behavior:'smooth'});if(t==='policy')return document.getElementById('policySection').scrollIntoView({behavior:'smooth'});if(t==='about')return scrollTo({top:document.body.scrollHeight,behavior:'smooth'});currentMode=t==='best'?'best':'all';currentCat='all';document.getElementById('shopTitle').innerText=t==='best'?'Best Sellers':'Shop All Products';filterProducts();document.getElementById('shopTitle').scrollIntoView({behavior:'smooth'});}
 function normalizeCat(c){return(c||'').toLowerCase().trim().replace(/shoes/g,'shoe');}
