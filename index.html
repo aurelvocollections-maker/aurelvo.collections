@@ -133,7 +133,7 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px;borde
 <script>
 const SHEET_CSV_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1469332574&single=true&output=csv";
 const SHEET_EDIT_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pubhtml";
-const ORDER_URL="https://script.google.com/macros/s/AKfycbzUrpBpOl1VJ6LSgPZztaBz202B9G5OAl9tA_9fDPUJ2vID9Fju8QgUH7hZEnHiKNWg/exec";
+const ORDER_URL="https://script.google.com/macros/s/AKfycbzCksykngc2REpjGwFGsqU7EUfOlfeaGJz2Os5qlO9HWZAeHmXMMweaRGbPT1XlSIcm/exec";
 let allProducts=[],currentCat='all',currentMode='all',currentProduct=null,currentQty=1,slideIdx=0,slideTimer,timerInt,logoClicks=0,showCount=12,copyNumber="";
 function getPayment(){return document.querySelector('input[name="pay"]:checked').value;}
 function updatePay(){let v=getPayment(),box=document.getElementById('payDetails'),txt=document.getElementById('payText');if(v==='Cash on Delivery'){box.style.display='none';copyNumber="";return;}box.style.display='block';if(v==='JazzCash'){copyNumber="03098890935";txt.innerHTML="<b>JazzCash</b><br>Number: <b>03098890935</b><br>Name: Zeeshan Ali";}if(v==='Nayapay'){copyNumber="03098890935";txt.innerHTML="<b>Nayapay</b><br>Number: <b>03098890935</b><br>Name: Zeeshan Ali";}if(v==='Meezan Bank'){copyNumber="00300116324578";txt.innerHTML="<b>Meezan Bank</b><br>Account: <b>00300116324578</b><br>Title: Zeeshan Ali";}}
