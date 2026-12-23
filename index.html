@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AURELVO - Luxury Watches</title><link rel="icon" href="favicon.png"><link rel="preconnect" href="https://images.unsplash.com"><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AURELVO - Luxury Watches</title><link rel="icon" href="favicon.png"><style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#080705;color:#fff;overflow-x:hidden}
 .topbar{background:linear-gradient(90deg,#d4af37,#f5d67a);color:#000;text-align:center;padding:9px;font-weight:800;font-size:13px}
 header{position:sticky;top:0;z-index:100;background:#000;border-bottom:1px solid #d4af37;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -78,7 +78,7 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px}summa
 <script>
 const SHEET="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1469332574&single=true&output=csv";
 const REV="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1959870546&single=true&output=csv";
-const ORDER_URL="https://script.google.com/macros/s/AKfycbxu9bObgKWSCRVD8JtufcSY2PP5yMIgP04b63yho7kE-QznbFyHHaECVTFtZsdUOGCz/exec";
+const ORDER_URL="https://script.google.com/macros/s/AKfycbyaEElSz1WBbm1CeU0zI3k_bEyb1xyIgZt-9vjjUomUUDYjlC_eqffaZ3jS-uMUZg/exec";
 let all=[],cat='all',cur=null,qty=1,slide=0,showCount=12,copyNumber="",showAllReviews=false,reviews=[];
 let timer=setInterval(()=>showSlide(slide+1),4000);
 function showSlide(n){let s=document.querySelectorAll('.lux-slide');slide=(n+s.length)%s.length;s.forEach((x,i)=>x.classList.toggle('active',i==slide))}
@@ -104,6 +104,6 @@ function renderReviews(){if(!reviews.length){reviewsSection.innerHTML='<p style=
 function submitReview(){if(!revName.value||!revText.value)return alert('Please enter name and review');let r={name:revName.value,text:revText.value,star:+revStar.value,product:cur?cur.name:'Aurelvo'};reviews.unshift(r);renderReviews();fetch(ORDER_URL,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'review',name:r.name,review:r.text,star:r.star,product:r.product})});alert('Thank you! Your review has been added ⭐')}
 function parseCSV(t){let rows=[],row=[],cell='',q=false;for(let i=0;i<t.length;i++){let ch=t[i];if(ch=='"'&&q&&t[i+1]=='"'){cell+='"';i++}else if(ch=='"')q=!q;else if(ch==','&&!q){row.push(cell);cell=''}else if((ch=='\n'||ch=='\r')&&!q){row.push(cell);cell='';if(row.some(v=>v.trim()))rows.push(row);row=[]}else cell+=ch}row.push(cell);if(row.some(v=>v.trim()))rows.push(row);return rows}
 async function load(url,fn){let rows=parseCSV(await(await fetch(url+'&t='+Date.now())).text());let h=rows[0].map(x=>x.trim().toLowerCase());fn(rows.slice(1).map(v=>{let o={};h.forEach((hh,i)=>o[hh]=(v[i]||'').trim());return o}))}
-load(SHEET,d=>{all=d.filter(p=>p.name);all.forEach(p=>p.sales=+p.sales||0);all.sort((a,b)=>b.sales-a.sales);filterProducts()});
+load(SHEET,d=>{all=d.filter(p=>p.name);all.forEach(p=>p.sales=+(p.sales||p.sale||p.sold||0));all.sort((a,b)=>b.sales-a.sales);filterProducts()});
 load(REV,d=>{reviews=d.map(o=>({name:o.name||'Customer',star:Math.min(5,Math.max(1,+o.stars||+o.star||5)),text:o.reviews||o.review||o.text||'',product:o.product||''})).filter(r=>r.text).reverse();renderReviews()});
 </script></body></html>
