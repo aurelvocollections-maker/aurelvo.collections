@@ -6,27 +6,12 @@ header{position:sticky;top:0;z-index:100;background:#000;border-bottom:1px solid
 nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;font-size:13px;font-weight:700}nav a{color:#ccc;text-decoration:none}
 .search{flex:1;min-width:180px;display:flex;background:#111;border:1px solid #d4af37;border-radius:25px;overflow:hidden}.search input{flex:1;background:none;border:none;padding:11px;color:#fff;outline:none}.search button{background:#d4af37;border:none;padding:0 16px;font-weight:800}
 .track-btn{background:#d4af37;color:#000;border:none;padding:11px 18px;border-radius:25px;font-weight:900;cursor:pointer;white-space:nowrap}
-.watch-anim{max-width:1200px;margin:18px auto 8px;border:1px solid #d4af37;border-radius:20px;background:#000;height:420px;display:flex;align-items:center;padding:30px;overflow:hidden}
-.wa-text{flex:1}.wa-text small{color:#d4af37;letter-spacing:5px;font-weight:800}.wa-text h2{font-family:Georgia;font-size:52px;margin:12px 0}.wa-text h2 i{color:#d4af37}
+.lux-slider{position:relative;max-width:1200px;margin:18px auto 8px;border-radius:20px;overflow:hidden;height:360px;border:1px solid #d4af37;background:#000}
+.lux-slide{position:absolute;inset:0;display:none;align-items:center;padding:30px;background-size:cover;background-position:center}.lux-slide.active{display:flex}
+.lux-slide:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25))}
+.lux-slide-text{position:relative;z-index:2}.lux-slide-text small{color:#d4af37;letter-spacing:5px;font-weight:800}.lux-slide-text h2{font-family:Georgia;font-size:52px;margin:12px 0}.lux-slide-text h2 i{color:#d4af37}
 .lux-btn{background:#d4af37;color:#000;padding:13px 30px;border-radius:25px;font-weight:900;border:none;margin-top:14px;cursor:pointer}
-.wa-stage{flex:1;position:relative;height:360px}
-.wa-part{position:absolute;left:50%;top:50%}
-.wa-strap-top{width:70px;height:130px;background:linear-gradient(#d4af37,#8a6d1f);border-radius:12px;transform:translate(-50%,-150px);animation:strapTop 6s ease-in-out infinite}
-.wa-strap-bottom{width:70px;height:130px;background:linear-gradient(#8a6d1f,#d4af37);border-radius:12px;transform:translate(-50%,20px);animation:strapBottom 6s ease-in-out infinite}
-.wa-bezel{width:210px;height:210px;border:14px solid #d4af37;border-radius:50%;transform:translate(-50%,-50%);animation:bezel 6s ease-in-out infinite;z-index:5}
-.wa-dial{width:185px;height:185px;background:radial-gradient(circle,#123a6b,#050d1a);border-radius:50%;transform:translate(-50%,-50%);animation:dial 6s ease-in-out infinite;z-index:3}
-.wa-gear{font-size:110px;color:#d4af37;transform:translate(-50%,-50%);animation:gear 6s ease-in-out infinite;z-index:2}
-.wa-glass{width:185px;height:185px;border-radius:50%;background:linear-gradient(135deg,rgba(255,255,255,.35),transparent 55%);transform:translate(-50%,-50%);animation:glass 6s ease-in-out infinite;z-index:6}
-.wa-hand{position:absolute;left:50%;bottom:50%;background:#fff;transform-origin:bottom;border-radius:4px}
-.h1{width:5px;height:55px;transform:translateX(-50%) rotate(35deg)}
-.h2{width:4px;height:75px;transform:translateX(-50%) rotate(-55deg);background:#d4af37}
-.wa-center{position:absolute;left:50%;top:50%;width:14px;height:14px;background:#d4af37;border-radius:50%;transform:translate(-50%,-50%)}
-@keyframes strapTop{0%,100%{transform:translate(-50%,-150px)}40%,60%{transform:translate(-50%,-210px)}}
-@keyframes strapBottom{0%,100%{transform:translate(-50%,20px)}40%,60%{transform:translate(-50%,85px)}}
-@keyframes bezel{0%,100%{transform:translate(-50%,-50%) scale(1)}40%,60%{transform:translate(-115%,-50%) scale(1.05)}}
-@keyframes dial{0%,100%{transform:translate(-50%,-50%)}40%,60%{transform:translate(-50%,-50%) scale(.92)}}
-@keyframes gear{0%,100%{transform:translate(-50%,-50%) rotate(0);opacity:0}40%,60%{transform:translate(15%,-50%) rotate(180deg);opacity:1}}
-@keyframes glass{0%,100%{transform:translate(-50%,-50%);opacity:1}40%,60%{transform:translate(15%,-115%);opacity:.7}}
+.prev,.next{position:absolute;top:50%;background:rgba(0,0,0,.6);color:#d4af37;border:1px solid #d4af37;width:42px;height:42px;border-radius:50%;z-index:5;cursor:pointer}.prev{left:10px}.next{right:10px}
 .trust-row{max-width:1200px;margin:auto;padding:0 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .trust-item{background:#111;border:1px solid #2a2a2a;border-radius:14px;padding:14px;text-align:center}.trust-item b{color:#d4af37;display:block;font-size:14px}.trust-item span{color:#aaa;font-size:12px}
 .section{max-width:1200px;margin:auto;padding:24px 16px 6px}.section p{color:#888;font-size:13px}
@@ -68,11 +53,15 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px}summa
 #reviewsSection:hover .rev-track{animation-play-state:paused}
 @keyframes revMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .rev-card{background:#111;padding:20px;border-radius:16px;line-height:1.6;width:300px;flex-shrink:0;overflow-wrap:anywhere}.rev-card p{color:#ccc;margin:10px 0}
-@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.card img{height:150px}.watch-anim{flex-direction:column;height:auto;text-align:center}.wa-text h2{font-size:34px}.wa-stage{width:100%}.trust-row{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.rev-card{width:260px}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.card img{height:150px}.lux-slider{height:340px}.lux-slide-text h2{font-size:32px}.trust-row{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.rev-card{width:260px}}
 </style></head><body>
 <div class="topbar">✦ LUXURY WATCHES ✦ TIMELESS STYLE FOR HIM & HER • CASH ON DELIVERY ALL PAKISTAN</div>
 <header><a href="#" onclick="goNav('home');return false" class="logo">AUREL<span>VO</span></a><nav><a href="#" onclick="goNav('home');return false">HOME</a><a href="#" onclick="goNav('all');return false">SHOP</a><a href="#" onclick="openCat('mens');return false">MENS</a><a href="#" onclick="openCat('ladies');return false">LADIES</a><a href="#" onclick="openCat('couple');return false">COUPLE</a><a href="#" onclick="openCat('bracelet');return false">BRACELETS</a><a href="#" onclick="showInfo('faq');return false">FAQ</a><a href="#" onclick="showInfo('policy');return false">POLICY</a></nav><div class="search"><input id="searchInput" placeholder="Search watch..." oninput="cat='all';showCount=50;filterProducts()"><button onclick="cat='all';filterProducts();shopTitle.scrollIntoView({behavior:'smooth'})">Search</button></div><button class="track-btn" onclick="trackModal.style.display='flex'">📦 Track Order</button></header>
-<div class="watch-anim"><div class="wa-text"><small>✦ LUXURY WATCHES ✦</small><h2>AUREL<i>VO</i></h2><p>Premium Mens, Ladies & Couple Watches</p><button class="lux-btn" onclick="goNav('all')">Shop Watches →</button></div><div class="wa-stage"><div class="wa-part wa-strap-top"></div><div class="wa-part wa-strap-bottom"></div><div class="wa-part wa-gear">⚙</div><div class="wa-part wa-dial"><span class="wa-hand h1"></span><span class="wa-hand h2"></span><span class="wa-center"></span></div><div class="wa-part wa-bezel"></div><div class="wa-part wa-glass"></div></div></div>
+<div class="lux-slider">
+<div class="lux-slide active" style="background-image:url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1200&q=60')"><div class="lux-slide-text"><small>✦ LUXURY WATCHES ✦</small><h2>AUREL<i>VO</i></h2><p>Premium Mens, Ladies & Couple Watches</p><button class="lux-btn" onclick="goNav('all')">Shop Watches →</button></div></div>
+<div class="lux-slide" style="background-image:url('https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=1200&q=60')"><div class="lux-slide-text"><small>✦ FOR HIM ✦</small><h2>MENS <i>LUXURY</i></h2><p>Bold Style, Premium Look</p><button class="lux-btn" onclick="openCat('mens')">Shop Mens →</button></div></div>
+<div class="lux-slide" style="background-image:url('https://i5.walmartimages.com/asr/ee144663-9a0f-4e66-b383-f05676077367.daca099606df5439c26a8335bc3ab5d3.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF')"><div class="lux-slide-text"><small>✦ FOR HER ✦</small><h2>LADIES & <i>COUPLE</i></h2><p>Elegant Watches & Bracelets</p><button class="lux-btn" onclick="openCat('couple')">Shop Couple →</button></div></div>
+<button class="prev" onclick="plusSlide(-1)">❮</button><button class="next" onclick="plusSlide(1)">❯</button></div>
 <div class="trust-row"><div class="trust-item"><b>✅ 100% Original</b><span>Checked Quality</span></div><div class="trust-item"><b>🔄 7 Days Exchange</b><span>Damaged / Wrong</span></div><div class="trust-item"><b>💵 Cash on Delivery</b><span>Pay on Delivery</span></div><div class="trust-item"><b>🚚 Fast Delivery</b><span>3-5 Days Pakistan</span></div></div>
 <div id="loading" style="text-align:center;padding:30px;color:#d4af37;font-weight:800">⏳ Loading Watches...</div>
 <div class="section"><h2>Shop by Category</h2><p>Mens, Ladies, Couple Watches & Bracelets</p></div><div class="cat-row" id="catRow"></div>
@@ -94,7 +83,10 @@ details{background:#111;padding:16px;border-radius:12px;margin-bottom:10px}summa
 const SHEET="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1469332574&single=true&output=csv";
 const REV="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIR_HTCYaywjkeB0LSzt3jzdjZcl4IRmCCbxNik0MLnD0kDvlT4zYTubJdqAn_T5PknME1O-19k7l0/pub?gid=1959870546&single=true&output=csv";
 const ORDER_URL="https://script.google.com/macros/s/AKfycbymcZ5RU_rqAlwJSmVHAxtBXZmY4oAD-toR1GXkK4xpQ2F7cF7KLaa6FAiqsU3yVVme/exec";
-let all=[],cat='all',cur=null,qty=1,showCount=12,copyNumber="",reviews=[];
+let all=[],cat='all',cur=null,qty=1,slide=0,showCount=12,copyNumber="",reviews=[];
+let timer=setInterval(()=>showSlide(slide+1),4000);
+function showSlide(n){let s=document.querySelectorAll('.lux-slide');slide=(n+s.length)%s.length;s.forEach((x,i)=>x.classList.toggle('active',i==slide))}
+function plusSlide(n){showSlide(slide+n);clearInterval(timer);timer=setInterval(()=>showSlide(slide+1),4000)}
 window.onscroll=()=>{topBtn.style.display=window.scrollY>300?'block':'none'};
 function trackOrder(){let v=trackInput.value.trim();if(!v)return alert('Order ID ya Mobile Number likho');window.open('https://wa.me/923098890935?text='+encodeURIComponent('Assalam o Alaikum, mera order track kar dein. Order ID / Mobile: '+v),'_blank')}
 function showInfo(id){infoSection.style.display='grid';document.getElementById(id).scrollIntoView({behavior:'smooth'})}
